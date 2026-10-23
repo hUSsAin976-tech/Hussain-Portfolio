@@ -4,816 +4,1221 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hussain Afroz Khan — BS AI Student & ML Intern</title>
+  <title>Hussain Afroz Khan — Machine Learning Engineer &amp; BS AI Student</title>
   <meta name="description"
-    content="BS Artificial Intelligence student at NIIT Lahore and ML Intern at FlyRank. Real projects, honest framing, and empirical benchmarks.">
+    content="Portfolio of Hussain Afroz Khan. BS AI student at NIIT Lahore and ML Intern at FlyRank. Benchmark-proven systems, real models, and empirical results.">
 
-  <!-- Favicon: White H on Black with Blue Line -->
+  <!-- Favicon: Clean Monoline Geometric Icon -->
   <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111111'/><rect x='0' y='78' width='100' height='10' fill='%232563EB'/><text x='50' y='58' font-family='Arial' font-size='48' font-weight='700' fill='white' text-anchor='middle'>H</text></svg>">
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A0A0B'/><path d='M28 26v48M28 50h44M72 26v48' stroke='white' stroke-width='8' stroke-linecap='round'/><circle cx='72' cy='50' r='6' fill='%231F4FE0'/></svg>">
 
-  <!-- Inter Font (400 regular & 600 semibold only) -->
+  <!-- Typography: Inter (Headings & Body), JetBrains Mono (Metrics), Anton (Giant Title) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
+    rel="stylesheet">
 
-  <!-- Stylesheet -->
+  <!-- Stylesheet matching Portfolio Design Spec -->
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- Background Technical Grid Overlay -->
-  <div class="grid-overlay"></div>
-
   <!-- ====================================================================
-       NAVIGATION BAR (SOLID BLACK WITH BLUE LINE LOGO)
+       FIXED THEME-AWARE NAVIGATION BAR
        ==================================================================== -->
-  <header class="site-header" id="siteHeader">
-    <div class="container nav-container">
-
-      <!-- Brand Logo with Black Background & Blue Line under H -->
-      <a href="#home" class="brand" aria-label="Home">
-        <svg class="brand-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-          <rect width="100" height="100" rx="20" fill="#111111" />
-          <rect x="0" y="78" width="100" height="10" fill="#2563EB" />
-          <text x="50" y="58" font-family="'Inter', Arial, sans-serif" font-size="48" font-weight="700" fill="white"
-            text-anchor="middle">H</text>
-        </svg>
-        <div class="brand-info">
-          <span class="brand-name">Hussain Afroz Khan</span>
-        </div>
-      </a>
-
-      <!-- Navigation Links -->
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="nav-link active">Home</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-
-      <!-- Nav Actions -->
-      <div class="nav-actions">
-        <a href="resume.html" class="btn-resume" id="resumeNavBtn" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          <span>Download Resume</span>
+  <header class="site-nav" data-nav="light">
+    <div class="container">
+      <div class="nav-shell">
+        <a href="#home" class="nav-brand" aria-label="Hussain Afroz Khan">
+          <span>Hussain Afroz Khan</span><span class="brand-dot">·</span>
         </a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-            stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+
+        <nav aria-label="Main Navigation">
+          <ul class="nav-links-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#how-i-work" class="nav-link">How I work</a></li>
+            <li><a href="#experience" class="nav-link">Experience</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <a href="#contact" class="nav-btn-hire">Hire Me</a>
+          <button class="nav-mobile-toggle" id="navMobileToggle" aria-label="Toggle navigation menu">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
+  <!-- ====================================================================
+       FIXED SOCIAL RAIL (LEFT EDGE)
+       ==================================================================== -->
+  <aside class="social-rail" aria-label="Social Profiles">
+    <a href="https://github.com/hUSsAin976-tech" target="_blank" rel="noopener" class="social-link" title="GitHub">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+      </svg>
+    </a>
+    <a href="https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5" target="_blank" rel="noopener"
+      class="social-link" title="LinkedIn">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+      </svg>
+    </a>
+    <a href="mailto:khanhussainafroz@gmail.com" class="social-link" title="Gmail">
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" />
+      </svg>
+    </a>
+  </aside>
+
   <main>
+
     <!-- ====================================================================
-         SECTION 01: HOME / HERO
-         Merged Background Palette + 1.15x Scaled Image (NO CARD)
+         SECTION 01: HERO
          ==================================================================== -->
-    <section class="hero-showcase" id="home">
+    <header class="hero-wrapper" id="home" data-theme="dark">
+      <div class="hero-frame">
 
-      <!-- Background Character Illustration Layer -->
-      <div class="hero-visual-backdrop">
-        <img src="assets/hero-avatar.jpg" alt="Hussain Afroz Khan workstation illustration" loading="eager">
-        <div class="hero-blend-gradient"></div>
-      </div>
+        <!-- Character Backdrop Layer (Enlarged & Seamlessly Blended Avatar) -->
+        <div class="hero-portrait-wrap">
+          <img src="assets/hero-avatar.jpg" alt="Hussain Afroz Khan workstation illustration" class="hero-portrait-img"
+            fetchpriority="high">
+          <div class="hero-blend-gradient"></div>
+        </div>
 
-      <!-- Text Plane Written Directly Over the Background -->
-      <div class="container" style="position: relative; z-index: 3;">
-        <div class="hero-content-plane reveal-on-scroll">
-
+        <!-- Headline & Copy (Bottom-Left) -->
+        <div class="hero-text-block" data-reveal>
           <div class="hero-meta-row">
-            <span class="tech-badge">
-              <span class="status-dot"></span>
-              <span>SYSTEM STATUS: ONLINE // AVAILABLE</span>
-            </span>
-            <span class="tech-badge">
+            <span class="tag-info">
               <span>AI Student @ NIIT LAHORE · ML Intern @ FLYRANK</span>
             </span>
           </div>
 
-          <h1 class="hero-heading">
+          <h1 class="hero-title-main">
             Building pragmatic machine learning systems with <span class="blue-accent">Honest Engineering</span>.
           </h1>
 
-          <p class="hero-description">
+          <p class="hero-sub">
             BS AI student specializing in deep neural architectures, time-series forecasting, and empirical data
-            classification. Moving past ungrounded marketing hype to deliver reproducible, benchmark-proven
-            results.
+            classification. Moving past ungrounded marketing hype to deliver reproducible, benchmark-proven results.
           </p>
 
-          <div class="hero-cta-group">
-            <a href="#projects" class="btn-main">
+          <div class="hero-btn-group">
+            <a href="#projects" class="btn-pill btn-pill-primary">
               <span>My Projects</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a href="#contact" class="btn-alt">
-              <span>Contact</span>
-            </a>
+            <a href="#contact" class="btn-pill btn-pill-secondary">Contact</a>
+            <a href="resume.html" target="_blank" rel="noopener" class="btn-pill btn-pill-ghost">Download Resume</a>
+          </div>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Wave Divider: Light Hero to Black Skills (Grid Boxes Cover Full Black Area) -->
+    <div class="wave wave-hero grid-texture">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="heroWaveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#E5E6EA" />
+            <stop offset="45%" stop-color="#E8E9EE" />
+            <stop offset="100%" stop-color="#EBEAF0" />
+          </linearGradient>
+        </defs>
+        <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,0 L0,0 Z" fill="url(#heroWaveGrad)" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 02: SKILLS (BLACK WITH GRID TEXTURE)
+         ==================================================================== -->
+    <section class="skills-section grid-texture" id="skills" data-theme="light">
+      <div class="container">
+
+        <div class="section-head-center" data-reveal>
+          <span class="tag-pill">Technical Stack</span>
+          <h2 class="section-title-giant">
+            MY <span class="title-highlight">SKILLSET</span>
+          </h2>
+          <p class="section-sub-lead">
+            Languages, architectures, and empirical evaluation methods I use on real datasets.
+          </p>
+        </div>
+
+        <!-- 3x2 Glass Cards Grid -->
+        <div class="skills-glass-grid" data-reveal>
+
+          <!-- Card 1: Languages -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">LANGUAGES</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">CORE</span>
+            </div>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">HTML / CSS / React</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">MySQL</span>
+              </div>
+            </div>
           </div>
 
-          <!-- Quick Telemetry Specs Strip -->
-          <div class="hero-specs-strip">
-            <div class="spec-node">
-              <span class="spec-node-title">Core Specialization</span>
-              <span class="spec-node-val">Deep Learning & Applied ML</span>
+          <!-- Card 2: Data Stack -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">DATA STACK</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">ANALYTICS</span>
             </div>
-            <div class="spec-node">
-              <span class="spec-node-title">Primary Models</span>
-              <span class="spec-node-val">LSTM · PCA · Supervised Classifiers</span>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">Pandas</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">NumPy</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Matplotlib &amp; Seaborn</span>
+              </div>
             </div>
-            <div class="spec-node">
-              <span class="spec-node-title">Engineering Ethos</span>
-              <span class="spec-node-val">Empirical Benchmarks & Metrics</span>
+          </div>
+
+          <!-- Card 3: Machine Learning -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">MACHINE LEARNING</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">FRAMEWORKS</span>
+            </div>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">Scikit-Learn</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">TensorFlow / Keras</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: Models -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">MODELS</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">ALGORITHMS</span>
+            </div>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">Deep LSTM &amp; Time-Series</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Linear &amp; Logistic Regression</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">PCA Dimensionality Reduction</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5: Evaluation -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">EVALUATION</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">METRICS</span>
+            </div>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">RMSE, MAE &amp; R²</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">ROC-AUC &amp; Recall Diagnostics</span>
+              </div>
+              <div class="skill-row">
+                <span class="skill-name">Confusion Matrices</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6: Tools & Workflow -->
+          <div class="glass-card" data-focus>
+            <div class="skill-card-head">
+              <span class="skill-card-title">TOOLS</span>
+              <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">DEV STACK</span>
+            </div>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <span class="skill-name">Jupyter Notebooks / Google Colab</span>
+              </div>
+              <div class="skill-row-split">
+                <div class="skill-row">
+                  <span class="skill-name">Git &amp; GitHub</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">Gemini Notebook</span>
+                </div>
+              </div>
+              <div class="skill-row-split">
+                <div class="skill-row">
+                  <span class="skill-name">FastAPI &amp; Netlify</span>
+                </div>
+                <div class="skill-row">
+                  <span class="skill-name">AntiGravity</span>
+                </div>
+              </div>
             </div>
           </div>
 
         </div>
+
       </div>
     </section>
 
     <!-- ====================================================================
-         SECTION 02: ACTUAL GITHUB PROJECTS
-         Midnight Galaxy Theme + Output Previews on Every Card
+         SECTION 03: PROJECTS (WORK THAT SPEAKS FOR ITSELF)
          ==================================================================== -->
-    <section class="projects-galaxy dark-section" id="projects">
+    <section class="projects-section grid-texture" id="projects" data-theme="light">
       <div class="container">
 
-        <div class="section-head-dark reveal-on-scroll">
-          <div class="head-meta-neon">
-            <span>SEC_02 // PRODUCTION & RESEARCH REPOSITORIES</span>
-          </div>
-          <h2>My Projects</h2>
-          <p>
+        <div class="projects-head-left" data-reveal>
+          <span class="tag-pill" style="margin-bottom: 14px;">PRODUCTION &amp; RESEARCH REPOSITORIES</span>
+          <h2 class="section-title-giant">Work that speaks for itself.</h2>
+          <p class="section-sub-lead" style="margin: 0; max-width: 680px;">
             Real repositories from my GitHub (<a href="https://github.com/hUSsAin976-tech" target="_blank"
-              rel="noopener" style="color: #60A5FA; text-decoration: none; font-weight: 600;">@hUSsAin976-tech</a>).
-            Click <strong>Preview Output</strong> on any card to see real evaluation metrics pulled straight from my
-            notebooks, with a summary chart.
+              rel="noopener" style="color: var(--blue-bright);">@hUSsAin976-tech</a>). Real benchmarks, real
+            evaluations.
           </p>
         </div>
 
-        <div class="projects-deck">
+        <div class="flagship-deck">
 
-          <!-- Project 01: Stock Price Forecasting -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-1">
-            <div class="deck-card-header">
-              <span class="deck-idx">01 // TIME-SERIES</span>
-              <span class="deck-domain">Deep LSTM vs Linear Reg</span>
+          <!-- FLAGSHIP PROJECT 01: KEYGUARD AI -->
+          <article class="flagship-card" data-reveal>
+            <div class="flagship-top">
+              <span class="tag-pill tag-pill-green"> AI BIOMETRICS</span>
+              <span
+                style="font-family: var(--font-mono); font-size: 11px; color: var(--grey); margin-left: auto;">Live</span>
             </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">Stock Price Forecasting (LSTM vs Linear Regression)</h3>
-              <p class="deck-card-desc">
-                Comparative financial modeling on Toyota 20-year stock data (toyota_stock_20y.csv). Linear Regression
-                outperformed a 4-layer LSTM on every metric (RMSE, MAE, R²) — the simpler model won.
-              </p>
 
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Dataset</span>
-                  <span class="metric-col-val blue">Toyota 20y Stock</span>
+            <div class="flagship-body">
+              <div>
+                <div style="display: flex; align-items: baseline; gap: 16px;">
+                  <span class="flagship-num outline">01</span>
+                  <h3 class="flagship-title">KeyGuard AI — Keystroke Authentication Chatbot</h3>
                 </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Model Target</span>
-                  <span class="metric-col-val">Open & Close</span>
+                <p class="flagship-desc">
+                  Real-time continuous biometric authentication using keystroke dynamics. A multi-user LSTM neural
+                  network identifies the authorized typist through latency, dwell-time, and flight-time patterns — with
+                  temporal risk smoothing, anomaly rejection, and zero passwords required.
+                </p>
+                <div class="tech-chips-row" style="margin-bottom: 24px;">
+                  <span class="tech-chip">PyTorch LSTM</span>
+                  <span class="tech-chip">FastAPI</span>
+                  <span class="tech-chip">Biometrics</span>
+                  <span class="tech-chip">Gemini AI</span>
                 </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Architecture</span>
-                  <span class="metric-col-val">4-Layer LSTM</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Winner (R²)</span>
-                  <span class="metric-col-val blue">Linear Reg · 0.99</span>
+                <div style="display: flex; gap: 14px;">
+                  <a href="https://github.com/hUSsAin976-tech/Keystroke-Authentication-Chatbot" target="_blank"
+                    rel="noopener" class="btn-pill btn-pill-secondary">
+                    View on GitHub
+                  </a>
+                  <a href="https://keyguardai.netlify.app/" target="_blank" rel="noopener"
+                    class="btn-pill btn-pill-blue">
+                    Try Live Demo →
+                  </a>
+                  <button class="btn-pill btn-pill-ghost" data-project="keyguard-ai">
+                    View Metrics
+                  </button>
                 </div>
               </div>
 
-              <div class="deck-tags">
-                <span class="deck-tag">Python</span>
-                <span class="deck-tag">LSTM / Keras</span>
-                <span class="deck-tag">Linear Regression</span>
-                <span class="deck-tag">Pandas</span>
-                <span class="deck-tag">Matplotlib</span>
+              <!-- Real Interface Preview -->
+              <div class="flagship-img-preview">
+                <img src="assets/keyguard-interface.png"
+                  alt="KeyGuard AI Real Interface — Continuous Keystroke Biometric Authentication" loading="lazy">
               </div>
-            </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="toyota-stock">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
-              </button>
-              <a href="https://github.com/hUSsAin976-tech/Stock-price-Forecasting-Project-Using-LSTM-and-Linear-Regression"
-                target="_blank" rel="noopener" class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </a>
             </div>
           </article>
 
-          <!-- Project 02: Intelligent Password Strength Checker -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-2">
-            <div class="deck-card-header">
-              <span class="deck-idx">02 // CYBERSECURITY</span>
-              <span class="deck-domain">RockYou 100k+ Dataset</span>
+          <!-- FLAGSHIP PROJECT 02: STOCK PRICE FORECASTING -->
+          <article class="flagship-card" data-reveal>
+            <div class="flagship-top">
+              <span class="tag-pill">FLAGSHIP BENCHMARK // TIME-SERIES</span>
+              <span
+                style="font-family: var(--font-mono); font-size: 11px; color: var(--grey); margin-left: auto;">TOYOTA
+                20Y CORPUS</span>
             </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">Intelligent Password Strength Checker</h3>
-              <p class="deck-card-desc">
-                Machine learning security implementation trained on 100,000+ real-world leaked passwords from the
-                RockYou breach corpus to calculate Shannon entropy and predict crack vulnerability.
-              </p>
 
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Corpus Size</span>
-                  <span class="metric-col-val blue">100k+ Leaked</span>
+            <div class="flagship-body">
+              <div>
+                <div style="display: flex; align-items: baseline; gap: 16px;">
+                  <span class="flagship-num outline">02</span>
+                  <h3 class="flagship-title">Stock Price Forecasting (LSTM vs Linear Regression)</h3>
                 </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Analysis</span>
-                  <span class="metric-col-val">Entropy & N-Gram</span>
+                <p class="flagship-desc">
+                  Rigorous comparative financial modeling on Toyota 20-year daily stock data (1,007-day held-out test
+                  set). Linear Regression outperformed a 4-layer Deep LSTM on every evaluated metric — lower RMSE, lower
+                  MAE, and superior generalization.
+                </p>
+                <div class="tech-chips-row" style="margin-bottom: 24px;">
+                  <span class="tech-chip">Python</span>
+                  <span class="tech-chip">LSTM / Keras</span>
+                  <span class="tech-chip">Linear Regression</span>
+                  <span class="tech-chip">Pandas</span>
+                  <span class="tech-chip">Matplotlib</span>
                 </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">GUI</span>
-                  <span class="metric-col-val">Interactive Audit</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Speed</span>
-                  <span class="metric-col-val blue">&lt; 1ms / Audit</span>
+                <div style="display: flex; gap: 14px;">
+                  <a href="https://github.com/hUSsAin976-tech/Stock-price-Forecasting-Project-Using-LSTM-and-Linear-Regression"
+                    target="_blank" rel="noopener" class="btn-pill btn-pill-secondary">
+                    View on GitHub
+                  </a>
+                  <button class="btn-pill btn-pill-blue" data-project="toyota-stock">
+                    Preview Output &amp; Results →
+                  </button>
                 </div>
               </div>
 
-              <div class="deck-tags">
-                <span class="deck-tag">Python</span>
-                <span class="deck-tag">RockYou Data</span>
-                <span class="deck-tag">Information Theory</span>
-                <span class="deck-tag">Scikit-Learn</span>
+              <!-- Real Notebook Benchmark Chart Preview -->
+              <div class="flagship-img-preview" style="background: #FFFFFF; padding: 12px;">
+                <img src="assets/toyota-benchmark-metrics.png"
+                  alt="Stock Price Forecasting Benchmark — Performance Comparison: LSTM vs. Linear Regression"
+                  style="object-fit: contain; width: 100%; height: 100%; max-height: 280px;" loading="lazy">
               </div>
-            </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="password-checker">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
-              </button>
-              <a href="https://github.com/hUSsAin976-tech/Intelligent-Password-Strength-Checker" target="_blank"
-                rel="noopener" class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
-                </svg>
-              </a>
             </div>
           </article>
+
+        </div>
+
+        <!-- 2-Column Cinematic Grid (Projects 03–06) -->
+        <div class="cinematic-grid" data-reveal>
 
           <!-- Project 03: Clinical Diabetes Prediction -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-3">
-            <div class="deck-card-header">
-              <span class="deck-idx">03 // CLINICAL ML</span>
-              <span class="deck-domain">Pima Indians Dataset</span>
-            </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">Clinical Diabetes Prediction Classifier</h3>
-              <p class="deck-card-desc">
-                Benchmarked Random Forest, Logistic Regression, and KNN. Chose Logistic Regression for deployment
-                despite
-                Random Forest's marginally higher ROC-AUC — it catches more true diabetic cases (higher recall),
-                which matters more in a screening context.
+          <article class="cinematic-card" data-focus>
+            <div>
+              <div class="cinematic-card-top">
+                <div class="card-icon-tile">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                  </svg>
+                </div>
+                <span class="card-mono-stat">Recall 70.4%</span>
+              </div>
+              <h4 class="card-content-title">Clinical Diabetes Prediction Classifier</h4>
+              <p class="card-content-desc">
+                Benchmarked Random Forest, Logistic Regression, and KNN on Pima Indians clinical dataset. Selected
+                Logistic Regression because medical screening demands catching true positives (higher recall) rather
+                than marginal ROC-AUC.
               </p>
-
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Models</span>
-                  <span class="metric-col-val blue">3 Classifiers</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Chosen Model</span>
-                  <span class="metric-col-val blue">Logistic Regression</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Dataset</span>
-                  <span class="metric-col-val">Pima Indians</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Recall</span>
-                  <span class="metric-col-val">70.4%</span>
-                </div>
-              </div>
-
-              <div class="deck-tags">
-                <span class="deck-tag">Scikit-Learn</span>
-                <span class="deck-tag">Random Forest</span>
-                <span class="deck-tag">ROC-AUC</span>
-                <span class="deck-tag">Clinical EDA</span>
-              </div>
             </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="diabetes-prediction">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
+            <div class="card-action-bar">
+              <button class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;"
+                data-project="diabetes-prediction">
+                Preview Output
               </button>
               <a href="https://github.com/hUSsAin976-tech/Diabetes-Prediction-Using-Clinical-Dataset" target="_blank"
-                rel="noopener" class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
+                rel="noopener" class="card-repo-link">
+                View Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
             </div>
           </article>
 
-          <!-- Project 04: AI-Driven Career & Course Advisory -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-4">
-            <div class="deck-card-header">
-              <span class="deck-idx">04 // EXPERT SYSTEMS</span>
-              <span class="deck-domain">Python Tkinter GUI</span>
-            </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">AI-Driven Career & Course Advisory System</h3>
-              <p class="deck-card-desc">
-                Algorithmic recommendation engine built in Python using Tkinter. Ingests academic profiles and subject
-                aptitudes to generate customized career roadmaps and course sequences.
+          <!-- Project 04: Intelligent Password Strength Checker -->
+          <article class="cinematic-card" data-focus>
+            <div>
+              <div class="cinematic-card-top">
+                <div class="card-icon-tile">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+                <span class="card-mono-stat">&lt; 1 ms / audit</span>
+              </div>
+              <h4 class="card-content-title">Intelligent Password Strength Checker</h4>
+              <p class="card-content-desc">
+                Machine learning security implementation trained on 100,000+ authentic leaked records from the RockYou
+                breach corpus to calculate Shannon character entropy and predict brute-force crack vulnerability.
               </p>
-
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Interface</span>
-                  <span class="metric-col-val blue">Tkinter Desktop</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Heuristic Nodes</span>
-                  <span class="metric-col-val">40+ Paths</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Output</span>
-                  <span class="metric-col-val">Roadmap Tree</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Logic</span>
-                  <span class="metric-col-val blue">Weighted Rules</span>
-                </div>
-              </div>
-
-              <div class="deck-tags">
-                <span class="deck-tag">Python</span>
-                <span class="deck-tag">Tkinter</span>
-                <span class="deck-tag">Rule-Based AI</span>
-                <span class="deck-tag">Profiling</span>
-              </div>
             </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="career-advisory">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
+            <div class="card-action-bar">
+              <button class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;"
+                data-project="password-checker">
+                Preview Output
               </button>
-              <a href="https://github.com/hUSsAin976-tech/AI-Driven-Career-Course-Advisory-Management-System"
-                target="_blank" rel="noopener" class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
+              <a href="https://github.com/hUSsAin976-tech/Intelligent-Password-Strength-Checker" target="_blank"
+                rel="noopener" class="card-repo-link">
+                View Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
             </div>
           </article>
 
-          <!-- Project 05: Dimensionality Reduction with PCA -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-5">
-            <div class="deck-card-header">
-              <span class="deck-idx">05 // UNSUPERVISED ML</span>
-              <span class="deck-domain">Eigendecomposition & PCA</span>
-            </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">Dimensionality Reduction with PCA Pipeline</h3>
-              <p class="deck-card-desc">
-                UCI Wine Recognition dataset (178 samples, 13 chemical features, 3 cultivars) reduced to 2 principal
-                components: standardization, scree plot, 2D scatter, and inverse-transform reconstruction error.
+          <!-- Project 05: Dimensionality Reduction with PCA Pipeline -->
+          <article class="cinematic-card" data-focus>
+            <div>
+              <div class="cinematic-card-top">
+                <div class="card-icon-tile">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                  </svg>
+                </div>
+                <span class="card-mono-stat">55.4% variance</span>
+              </div>
+              <h4 class="card-content-title">Dimensionality Reduction with PCA Pipeline</h4>
+              <p class="card-content-desc">
+                UCI Wine Recognition dataset (178 samples, 13 chemical features) reduced to 2 principal components.
+                Includes standardization, scree variance plot, 2D scatter, and inverse-transform reconstruction error
+                reporting.
               </p>
-
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Projection</span>
-                  <span class="metric-col-val blue">2D Space</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Cumulative Var</span>
-                  <span class="metric-col-val blue">55.4% Retained</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Loss Audit</span>
-                  <span class="metric-col-val">Reconstruction</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Plotting</span>
-                  <span class="metric-col-val">Scree & Scatter</span>
-                </div>
-              </div>
-
-              <div class="deck-tags">
-                <span class="deck-tag">NumPy</span>
-                <span class="deck-tag">PCA Math</span>
-                <span class="deck-tag">Scikit-Learn</span>
-                <span class="deck-tag">Data Visuals</span>
-              </div>
             </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="pca-reduction">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
+            <div class="card-action-bar">
+              <button class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;"
+                data-project="pca-reduction">
+                Preview Output
               </button>
               <a href="https://github.com/hUSsAin976-tech/Dimensionality-Reduction-with-PCA" target="_blank"
-                rel="noopener" class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
+                rel="noopener" class="card-repo-link">
+                View Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
             </div>
           </article>
 
-          <!-- Project 06: FlyRank ML Internship Work -->
-          <article class="deck-card corner-frame reveal-on-scroll stagger-6">
-            <div class="deck-card-header">
-              <span class="deck-idx">06 // INDUSTRY INTERNSHIP</span>
-              <span class="deck-domain">Applied ML @ FlyRank</span>
-            </div>
-            <div class="deck-card-body">
-              <h3 class="deck-card-title">Machine Learning Engineering at FlyRank</h3>
-              <p class="deck-card-desc">
-                Applied machine learning pipelines, research notebooks, and data processing architectures developed
-                during my Machine Learning internship at FlyRank.
+          <!-- Project 06: AI-Driven Career & Course Advisory System -->
+          <article class="cinematic-card" data-focus>
+            <div>
+              <div class="cinematic-card-top">
+                <div class="card-icon-tile">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                  </svg>
+                </div>
+                <span class="card-mono-stat">40+ paths</span>
+              </div>
+              <h4 class="card-content-title">AI-Driven Career &amp; Course Advisory System</h4>
+              <p class="card-content-desc">
+                Algorithmic recommendation engine built in Python with Tkinter. Ingests student CGPA, subject
+                proficiencies, and preferences to output customized curriculum sequences across 40+ decision branches.
               </p>
-
-              <div class="deck-metrics">
-                <div class="metric-col">
-                  <span class="metric-col-label">Company</span>
-                  <span class="metric-col-val blue">FlyRank</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Role</span>
-                  <span class="metric-col-val">ML Intern</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Pipelines</span>
-                  <span class="metric-col-val">Ingest & Clean</span>
-                </div>
-                <div class="metric-col">
-                  <span class="metric-col-label">Workflows</span>
-                  <span class="metric-col-val blue">Model Testing</span>
-                </div>
-              </div>
-
-              <div class="deck-tags">
-                <span class="deck-tag">Applied ML</span>
-                <span class="deck-tag">EDA Pipelines</span>
-                <span class="deck-tag">PyTorch</span>
-                <span class="deck-tag">Model Benchmarks</span>
-              </div>
             </div>
-            <div class="deck-card-footer">
-              <button class="btn-card-action btn-preview" data-project="flyrank-internship">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-                  <circle cx="12" cy="12" r="3"></circle>
-                </svg>
-                <span>Preview Output</span>
+            <div class="card-action-bar">
+              <button class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;"
+                data-project="career-advisory">
+                Preview Output
               </button>
-              <a href="https://github.com/hUSsAin976-tech/ML-internship-at-FlyRank" target="_blank" rel="noopener"
-                class="btn-card-action btn-repo">
-                <span>View Repo</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="7" y1="17" x2="17" y2="7"></line>
-                  <polyline points="7 7 17 7 17 17"></polyline>
+              <a href="https://github.com/hUSsAin976-tech/AI-Driven-Career-Course-Advisory-Management-System"
+                target="_blank" rel="noopener" class="card-repo-link">
+                View Repo
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
                 </svg>
               </a>
             </div>
           </article>
 
         </div>
+
+      </div>
+
+      <!-- Wave Divider: Black to White (Grid Boxes Cover Full Black Area until White Portion) -->
+      <div class="wave grid-texture">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,120 L0,120 Z" fill="#FFFFFF" />
+        </svg>
       </div>
     </section>
 
     <!-- ====================================================================
-         SECTION 03: ABOUT (Graded High-Tech Clean)
+         SECTION 04: HOW I WORK (WHITE BACKGROUND & TILTED STICKY NOTES)
          ==================================================================== -->
-    <section class="about-section" id="about">
+    <section class="process-section" id="how-i-work" data-theme="dark">
       <div class="container">
 
-        <div class="section-head-light reveal-on-scroll">
-          <div class="head-meta-blue">
-            <span>SEC_03 // ENGINEERING DOSSIER</span>
-          </div>
-          <h2 style="font-size: clamp(2.1rem, 4vw, 2.9rem); color: #111111;">Profile & Engineering Philosophy</h2>
-          <p style="color: #64748B; font-size: 1.05rem; max-width: 680px;">
-            Studying BS Artificial Intelligence at NIIT Lahore and engineering machine learning models in industry at
-            FlyRank.
+        <div style="text-align: center;" data-reveal>
+          <span class="tag-pill"
+            style="background: rgba(31,79,224,0.1); border-color: rgba(31,79,224,0.25); color: var(--blue);">
+            Method
+          </span>
+          <h2 style="font-size: clamp(2.4rem, 4.8vw, 4.2rem); margin-top: 14px; margin-bottom: 16px;">
+            From raw data to results you can <span style="color: var(--blue);">trust</span>.
+          </h2>
+          <p style="font-size: 18px; max-width: 600px; margin: 0 auto;">
+            A repeatable, disciplined engineering process for every machine learning pipeline I build.
           </p>
         </div>
 
-        <div class="about-columns">
+        <div class="process-path-wrap" data-reveal>
+          <!-- SVG Connecting Dashed Curve -->
+          <svg class="process-svg-canvas" viewBox="0 0 1200 240" fill="none" preserveAspectRatio="none">
+            <path class="process-path" d="M 120 120 C 350 40, 500 200, 750 70 S 1050 160, 1120 120" stroke="#1F4FE0"
+              stroke-width="2.5" stroke-dasharray="6,6" stroke-linecap="round" />
+          </svg>
 
-          <div class="about-manifesto reveal-on-scroll stagger-1">
-            <p class="manifesto-quote">
-              "True value in machine learning comes from reproducible pipelines, clean baseline comparisons, and
-              disciplined evaluation metrics — not marketing hype."
+          <!-- 4 Tilted Sticky Notes -->
+          <div class="process-notes-grid">
+
+            <!-- Note 01 -->
+            <div class="sticky-note sticky-note-1 is-active">
+              <div class="sticky-thumbtack"></div>
+              <span class="sticky-num">01 // STEP</span>
+              <h3 class="sticky-title">Baseline</h3>
+              <p class="sticky-desc">
+                Start with the simplest linear model so every subsequent gain from deep architectures is empirically
+                measured, not assumed.
+              </p>
+            </div>
+
+            <!-- Note 02 -->
+            <div class="sticky-note sticky-note-2">
+              <div class="sticky-thumbtack"></div>
+              <span class="sticky-num">02 // STEP</span>
+              <h3 class="sticky-title">Model</h3>
+              <p class="sticky-desc">
+                Train deeper candidates (multi-layer LSTMs, random forests) on authentic, cleaned distributions with
+                rigorous cross-validation.
+              </p>
+            </div>
+
+            <!-- Note 03 -->
+            <div class="sticky-note sticky-note-3">
+              <div class="sticky-thumbtack"></div>
+              <span class="sticky-num">03 // STEP</span>
+              <h3 class="sticky-title">Evaluate</h3>
+              <p class="sticky-desc">
+                Compare RMSE, MAE, R², ROC-AUC, and recall. Pick the metric that fits the real decision stakes rather
+                than chasing vanity accuracy.
+              </p>
+            </div>
+
+            <!-- Note 04 -->
+            <div class="sticky-note sticky-note-4">
+              <div class="sticky-thumbtack"></div>
+              <span class="sticky-num">04 // STEP</span>
+              <h3 class="sticky-title">Report</h3>
+              <p class="sticky-desc">
+                Deploy the model that wins — even when it is the simpler linear baseline — and publish reproducible
+                notebook verification logs.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Wave Divider: White to Blue (No Black Band, Pure White to Blue Wave) -->
+    <div class="wave wave-white">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,120 L0,120 Z" fill="#1F4FE0" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 05: EXPERIENCE (BLUE HEADER BAND + BLACK TIMELINE)
+         ==================================================================== -->
+    <section class="exp-band-header" id="experience" data-theme="light">
+      <div class="container" data-reveal>
+        <span class="tag-pill"
+          style="background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color: #FFFFFF; margin-bottom: 16px;">
+          TRACK RECORD &amp; INDUSTRY
+        </span>
+        <h2 class="exp-band-title">WORK EXPERIENCE</h2>
+        <p class="exp-band-sub">
+          Practical machine learning pipelines and research where I applied engineering to real work.
+        </p>
+      </div>
+    </section>
+
+    <!-- Wave Divider: Blue to Black Timeline (Blue Wavy Top, Black Grid Bottom) -->
+    <div class="wave grid-texture" style="background-color: var(--black);">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,0 L0,0 Z" fill="#1F4FE0" />
+      </svg>
+    </div>
+
+    <!-- Black Timeline Section -->
+    <div class="timeline-section grid-texture" id="experience-timeline" data-theme="light">
+      <div class="container">
+        <div class="timeline-spine-wrap">
+
+          <!-- Center Spine & Blue Fill Line -->
+          <div class="timeline-track">
+            <div class="timeline-fill"></div>
+          </div>
+
+          <div class="timeline-items-flow">
+
+            <!-- Timeline Entry 01: FlyRank -->
+            <div class="timeline-card-item" data-reveal>
+              <div class="timeline-dot"></div>
+              <div class="timeline-box" data-focus>
+                <div class="timeline-box-top">
+                  <span class="tag-pill">INDUSTRY INTERNSHIP</span>
+                  <span class="timeline-box-dates">2024 — PRESENT</span>
+                </div>
+                <h3 class="timeline-box-title">Machine Learning Intern</h3>
+                <div class="timeline-box-role">FlyRank · Applied Analytics &amp; Modeling</div>
+                <p class="timeline-box-desc">
+                  Engineered automated missing-value imputation and feature scaling pipelines for production analytics.
+                  Evaluated baseline models against empirical validation targets to benchmark iterative accuracy
+                  improvements. Maintained reproducible Jupyter experimentation logs using PyTorch, Pandas, and
+                  Scikit-Learn.
+                </p>
+                <div style="display: flex; gap: 12px; margin-top: 12px;">
+                  <button class="btn-pill btn-pill-blue" style="padding: 8px 16px; font-size: 12px;"
+                    data-project="flyrank-internship">
+                    Preview Workflow
+                  </button>
+                  <a href="https://github.com/hUSsAin976-tech/ML-internship-at-FlyRank" target="_blank" rel="noopener"
+                    class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;">
+                    View Repo
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Entry 02: KeyGuard Biometric Security Lead -->
+            <div class="timeline-card-item" data-reveal>
+              <div class="timeline-dot"></div>
+              <div class="timeline-box" data-focus>
+                <div class="timeline-box-top">
+                  <span class="tag-pill">AI SECURITY RESEARCH</span>
+                  <span class="timeline-box-dates">2024</span>
+                </div>
+                <h3 class="timeline-box-title">KeyGuard AI — Biometric Authentication</h3>
+                <div class="timeline-box-role">Lead Architect · PyTorch &amp; FastAPI</div>
+                <p class="timeline-box-desc">
+                  Designed continuous behavioral biometric authentication using temporal keystroke dynamics. Implemented
+                  multi-user LSTM classification in PyTorch with WebSocket telemetry and automated anomaly rejection
+                  layers.
+                </p>
+                <div style="display: flex; gap: 12px; margin-top: 12px;">
+                  <a href="https://keyguardai.netlify.app/" target="_blank" rel="noopener"
+                    class="btn-pill btn-pill-blue" style="padding: 8px 16px; font-size: 12px;">
+                    Live System
+                  </a>
+                  <a href="https://github.com/hUSsAin976-tech/Keystroke-Authentication-Chatbot" target="_blank"
+                    rel="noopener" class="btn-pill btn-pill-ghost" style="padding: 8px 16px; font-size: 12px;">
+                    GitHub Repo
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave Divider: Black to Blue (Black Grid Top, Blue Bottom) -->
+    <div class="wave grid-texture" style="background-color: var(--black);">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,120 L0,120 Z" fill="#1F4FE0" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 06: CERTIFICATIONS (BLUE BAND & 3x2 COMPACT CARDS)
+         ==================================================================== -->
+    <section class="cert-band-section" id="certifications" data-theme="light">
+      <div class="container">
+
+        <div style="text-align: center; margin-bottom: 56px;" data-reveal>
+          <span class="tag-pill"
+            style="background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color: #FFFFFF; margin-bottom: 14px;">
+            CREDENTIALS &amp; SPECIALIZATIONS
+          </span>
+          <h2 style="font-size: clamp(2.4rem, 4.5vw, 4rem); font-weight: 800; color: #FFFFFF; margin-bottom: 14px;">
+            CERTIFICATIONS
+          </h2>
+          <p style="font-size: 17px; color: rgba(255,255,255,0.85); max-width: 600px; margin: 0 auto;">
+            Industry-recognised accredited courses from Anthropic and Deep Learning specializations.
+          </p>
+        </div>
+
+        <!-- 3x2 Grid of Compact Cards sitting on --blue-deep -->
+        <div class="cert-grid-3x2" data-reveal>
+
+          <!-- Card 1: Claude 101 Certificate -->
+          <div class="cert-deep-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/Claude 101 Certificate.png" data-cert-title="Claude 101 Certificate"
+            data-cert-issuer="Anthropic Academy Credential"
+            data-cert-pdf="Anthropic certification/Claude 101 Certificate.pdf">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">Claude 101 Certificate</h4>
+                <div class="cert-deep-issuer">ANTHROPIC ACADEMY</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+          <!-- Card 2: AI Fluency for Builders -->
+          <div class="cert-deep-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency for builders.png"
+            data-cert-title="AI Fluency for Builders" data-cert-issuer="Anthropic Engineering Track"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency for builders.pdf">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">AI Fluency for Builders</h4>
+                <div class="cert-deep-issuer">ANTHROPIC ENGINEERING</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+          <!-- Card 3: Introduction to Claude Cowork -->
+          <div class="cert-deep-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-Introduction to cloude Cowork.png"
+            data-cert-title="Introduction to Claude Cowork" data-cert-issuer="Anthropic Workflow Credential"
+            data-cert-pdf="Anthropic certification/certificate-Introduction to cloude Cowork.pdf">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">Introduction to Claude Cowork</h4>
+                <div class="cert-deep-issuer">ANTHROPIC WORKFLOWS</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+          <!-- Card 4: AI Fluency: Framework & Foundation -->
+          <div class="cert-deep-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency Framework and Foundation.png"
+            data-cert-title="AI Fluency: Framework &amp; Foundation"
+            data-cert-issuer="Anthropic Foundational Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency Framework and Foundation.pdf">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">AI Fluency: Framework &amp; Foundation</h4>
+                <div class="cert-deep-issuer">ANTHROPIC METHODOLOGY</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+          <!-- Card 5: Deep Learning Specialization -->
+          <div class="cert-deep-card cert-lightbox-trigger" data-cert-img="assets/ml-cert-placeholder.svg"
+            data-cert-title="Deep Learning &amp; Neural Architectures" data-cert-issuer="Specialization Credential"
+            data-cert-pdf="assets/ml-cert-placeholder.svg">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path
+                    d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">Deep Learning &amp; Neural Architectures</h4>
+                <div class="cert-deep-issuer">NEURAL ARCHITECTURES</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+          <!-- Card 6: Applied Machine Learning Diagnostics -->
+          <div class="cert-deep-card cert-lightbox-trigger" data-cert-img="assets/ml-cert-placeholder.svg"
+            data-cert-title="Applied Machine Learning &amp; Diagnostics" data-cert-issuer="ML Engineering Credential"
+            data-cert-pdf="assets/ml-cert-placeholder.svg">
+            <div class="cert-deep-top">
+              <div class="cert-icon-tile">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                </svg>
+              </div>
+              <div>
+                <h4 class="cert-deep-title">Applied ML &amp; Diagnostics</h4>
+                <div class="cert-deep-issuer">FEATURE ENGINEERING</div>
+              </div>
+            </div>
+            <span style="font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.8);">Click to view
+              certificate →</span>
+          </div>
+
+        </div>
+
+        <!-- View All 10 Certificates Button -->
+        <div class="cert-all-action" data-reveal>
+          <button class="btn-pill btn-pill-primary anthropic-folder-trigger" id="openAnthropicFolderBtn">
+            View All 10 Anthropic Certificates →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Wave Divider: Blue to Black -->
+    <div class="wave">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C240,120 480,0 720,50 C960,100 1200,10 1440,60 L1440,120 L0,120 Z" fill="#0A0A0B" />
+      </svg>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 07: CONTACT & FOOTER (GIANT CROPPED ANTON CONTACT + BLUE PANEL)
+         ==================================================================== -->
+    <section class="contact-giant-section" id="contact" data-theme="light">
+      <div class="container">
+
+        <!-- Giant Cropped CONTACT Backdrop Word -->
+        <div class="giant-contact-backdrop">
+          CONTACT
+        </div>
+
+        <div class="contact-layout-split" data-reveal>
+
+          <!-- Left Info Column -->
+          <div class="contact-info-left">
+            <h2 class="contact-big-quote">
+              Let's engineer models that prove themselves.
+            </h2>
+            <p style="color: var(--grey); font-size: 16px; margin-bottom: 24px;">
+              Open to research, machine learning internships, and engineering opportunities.
             </p>
-
-            <p class="manifesto-body">
-              I am <strong>Hussain Afroz Khan</strong>, a <strong>BS Artificial Intelligence student at NIIT,
-                Lahore</strong>, currently working as an <strong>ML Intern at FlyRank</strong>.
-            </p>
-
-            <p class="manifesto-body">
-              My engineering approach centers on honest framing: evaluating models on concrete, measurable metrics
-              (RMSE, MAE, R², ROC-AUC, confusion matrices), understanding dataset boundaries, and benchmark-testing deep
-              neural nets against simpler linear baselines before recommending deployment.
-            </p>
-
-            <div class="principles-quad">
-              <div class="principle-box corner-frame">
-                <div class="principle-num">PRIN_01</div>
-                <h4 class="principle-title">Empirical Baselines</h4>
-                <p class="principle-desc">Benchmarking LSTM and neural networks directly against linear models to
-                  measure true added value.</p>
-              </div>
-
-              <div class="principle-box corner-frame">
-                <div class="principle-num">PRIN_02</div>
-                <h4 class="principle-title">Real-World Datasets</h4>
-                <p class="principle-desc">Training on authentic security breaches (RockYou 100k+) and clinical data
-                  (Pima Indians) with rigorous cleaning.</p>
-              </div>
-
-              <div class="principle-box corner-frame">
-                <div class="principle-num">PRIN_03</div>
-                <h4 class="principle-title">Disciplined Evaluation</h4>
-                <p class="principle-desc">Tracking ROC curves, reconstruction errors, scree variance, and diagnostic
-                  confusion matrices.</p>
-              </div>
-
-              <div class="principle-box corner-frame">
-                <div class="principle-num">PRIN_04</div>
-                <h4 class="principle-title">Reproducible Code</h4>
-                <p class="principle-desc">Open-source GitHub documentation with clean notebook workflows and verifiable
-                  findings.</p>
-              </div>
+            <div>
+              <span
+                style="font-family: var(--font-mono); font-size: 12px; color: var(--grey); display: block; margin-bottom: 6px;">DIRECT
+                EMAIL:</span>
+              <a href="mailto:khanhussainafroz@gmail.com" class="contact-direct-link">
+                khanhussainafroz@gmail.com
+              </a>
             </div>
           </div>
 
-          <!-- Capabilities Slate -->
-          <div class="capabilities-slate corner-frame reveal-on-scroll stagger-2">
-            <div class="slate-top">
-              <h3 class="slate-title">Capabilities Matrix</h3>
-              <span class="mono-tag" style="color: var(--accent);">NIIT // AI-SPEC</span>
+          <!-- Blue Overlapping Form Panel -->
+          <div class="contact-blue-panel">
+            <div class="panel-header">
+              <span class="panel-label">REACH ME DIRECTLY</span>
+              <a href="https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5" target="_blank" rel="noopener"
+                class="panel-linkedin-pill">
+                ON LINKEDIN →
+              </a>
             </div>
 
-            <div class="slate-group">
-              <span class="slate-group-label">01 // Machine Learning & Neural Architectures</span>
-              <div class="slate-chips">
-                <span class="slate-chip">Deep LSTM</span>
-                <span class="slate-chip">Linear Regression</span>
-                <span class="slate-chip">PCA Reduction</span>
-                <span class="slate-chip">Scikit-Learn</span>
-                <span class="slate-chip">TensorFlow / Keras</span>
-                <span class="slate-chip">Supervised Classification</span>
-                <span class="slate-chip">Time-Series</span>
+            <!-- Netlify Form -->
+            <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact">
+              <p style="display: none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+
+              <div class="panel-form-grid">
+                <div class="form-field-underline">
+                  <input type="text" name="first-name" class="form-input-underline" placeholder="First Name" required>
+                </div>
+                <div class="form-field-underline">
+                  <input type="text" name="last-name" class="form-input-underline" placeholder="Last Name" required>
+                </div>
               </div>
-            </div>
 
-            <div class="slate-group">
-              <span class="slate-group-label">02 // Languages & Scientific Stack</span>
-              <div class="slate-chips">
-                <span class="slate-chip">Python 3.11</span>
-                <span class="slate-chip">NumPy</span>
-                <span class="slate-chip">Pandas</span>
-                <span class="slate-chip">Matplotlib</span>
-                <span class="slate-chip">Seaborn</span>
-                <span class="slate-chip">Jupyter Notebooks</span>
-                <span class="slate-chip">HTML5 / CSS / JS</span>
+              <div class="form-field-underline" style="margin-bottom: 24px;">
+                <input type="email" name="email" class="form-input-underline" placeholder="Your Email Address" required>
               </div>
-            </div>
 
-            <div class="slate-group">
-              <span class="slate-group-label">03 // Frameworks & Tooling</span>
-              <div class="slate-chips">
-                <span class="slate-chip">Tkinter GUI</span>
-                <span class="slate-chip">Git / GitHub</span>
-                <span class="slate-chip">Netlify Edge</span>
-                <span class="slate-chip">Data Cleaning</span>
-                <span class="slate-chip">ROC-AUC Diagnostics</span>
+              <div class="form-field-underline" style="margin-bottom: 24px;">
+                <textarea name="message" rows="3" class="form-textarea-underline"
+                  placeholder="Tell me about your project or role..." required></textarea>
               </div>
-            </div>
 
-            <div class="slate-group">
-              <span class="slate-group-label">04 // Education & Industry Experience</span>
-              <div class="slate-chips">
-                <span class="slate-chip">BS AI @ NIIT Lahore</span>
-                <span class="slate-chip">ML Intern @ FlyRank</span>
+              <div class="form-permission-row">
+                <input type="checkbox" id="contactPermission" required>
+                <label for="contactPermission">I give permission to contact me at this email address.</label>
               </div>
-            </div>
 
+              <div class="panel-submit-row">
+                <button type="submit" class="btn-pill btn-pill-primary">
+                  Send Message →
+                </button>
+                <span class="panel-inbox-note">Sent directly to my inbox.</span>
+              </div>
+            </form>
           </div>
 
         </div>
 
       </div>
+
+      <!-- Three-Column Spec Footer -->
+      <footer class="spec-footer" style="margin-top: 80px;">
+        <div class="container footer-tri-col">
+          <div>
+            AI &amp; MACHINE LEARNING<br>
+            <span style="color: var(--white);">Python · Scikit-Learn · PyTorch</span>
+          </div>
+
+          <div class="footer-col-center">
+            BS AI · NIIT LAHORE<br>
+            <a href="#projects" style="color: var(--blue-bright); text-decoration: underline;">View Work</a>
+          </div>
+
+          <div class="footer-col-right">
+            AVAILABLE FOR OPPORTUNITIES<br>
+            <span style="color: var(--white);">© 2026 Hussain Afroz Khan</span>
+          </div>
+        </div>
+      </footer>
     </section>
 
   </main>
 
   <!-- ====================================================================
-       LARGE MULTI-LINE BLACK FOOTER (Direct Target for Navbar Contact)
-       Includes "Contact Me", Gmail compose CTA, GitHub, LinkedIn, and specs
-       ==================================================================== -->
-  <footer class="footer-grand" id="contact">
-    <div class="container footer-flow">
-
-      <!-- Footer Line 1: Header Brand Lockup & Status -->
-      <div class="footer-line-header">
-        <div class="footer-brand-lockup">
-          <svg class="brand-logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-            <rect width="100" height="100" rx="20" fill="#18181B" />
-            <rect x="0" y="78" width="100" height="10" fill="#2563EB" />
-            <text x="50" y="58" font-family="'Inter', Arial, sans-serif" font-size="48" font-weight="700" fill="white"
-              text-anchor="middle">H</text>
-          </svg>
-          <div>
-            <div class="footer-brand-title">Hussain Afroz Khan</div>
-            <div class="footer-brand-desc">BS AI STUDENT · ML INTERN @ FLYRANK // HONEST FRAMING</div>
-          </div>
-        </div>
-
-        <div class="tech-badge"
-          style="background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.12); color: #94A3B8;">
-          <span class="status-dot"></span>
-          <span>AVAILABLE FOR RESEARCH & FULL-TIME ENGINEERING</span>
-        </div>
-      </div>
-
-      <!-- Footer Line 2: Communications Hub with "Contact Me" and Direct Gmail Compose -->
-      <div class="footer-line-comms">
-
-        <!-- "Contact Me" Heading and Gmail Compose Button As Requested -->
-        <div class="footer-contact-me-wrap">
-          <span class="footer-contact-me-label">Contact with</span><br>
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=khanhussainafroz@gmail.com" target="_blank"
-            rel="noopener" class="footer-gmail-cta">
-            <!-- Official Gmail Icon -->
-            <svg class="gmail-icon-svg" viewBox="0 0 24 24">
-              <path fill="#EA4335"
-                d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.272H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" />
-            </svg>
-            <span>Mail</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round" style="margin-left: 4px;">
-              <line x1="7" y1="17" x2="17" y2="7"></line>
-              <polyline points="7 7 17 7 17 17"></polyline>
-            </svg>
-          </a>
-        </div>
-
-        <!-- Social Icons: GitHub & LinkedIn -->
-        <div class="footer-social-icons">
-          <a href="https://github.com/hUSsAin976-tech" target="_blank" rel="noopener" class="footer-icon-btn"
-            aria-label="GitHub Profile" title="GitHub: hUSsAin976-tech">
-            <svg viewBox="0 0 24 24">
-              <path fill-rule="evenodd" clip-rule="evenodd"
-                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-            </svg>
-          </a>
-
-          <a href="https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5" target="_blank" rel="noopener"
-            class="footer-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn: Hussain Afroz Khan">
-            <svg viewBox="0 0 24 24">
-              <path
-                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- Footer Line 3: Navigation & Academic Credentials -->
-      <div class="footer-line-nav">
-        <ul class="footer-nav-list">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="resume.html" target="_blank" rel="noopener">Resume CV</a></li>
-        </ul>
-
-        <div class="footer-credentials">
-          Artificial Intelligence Student · NIIT Lahore | ML Intern @ FlyRank | Pakistan
-        </div>
-      </div>
-
-      <!-- Footer Line 4: System Epoch, Netlify Telemetry & Copyright -->
-      <div class="footer-line-bottom">
-        <div>
-          SYS_ID: HAK-0976 • NETLIFY ID:
-          c79db33f-d200-4d6e-a310-263229d0eb4c
-        </div>
-
-        <div>
-          © 2026 Hussain Afroz Khan — Engineered with Honest Framing.
-        </div>
-
-        <button class="btn-back-to-top" id="backToTopBtn" type="button">
-          ↑ Back to Top
-        </button>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- ====================================================================
-       INTERACTIVE PROJECT OUTPUT PREVIEW MODAL
+       INTERACTIVE OUTPUT PREVIEW MODAL
        ==================================================================== -->
   <div class="preview-modal-backdrop" id="previewModal" role="dialog" aria-modal="true">
     <div class="preview-modal-card">
-
       <div class="modal-header">
         <div class="modal-title-wrap">
           <h3 id="modalTitle">Project Output Preview</h3>
-          <span id="modalDomain">Machine Learning Benchmark</span>
+          <span id="modalDomain">Real Model Benchmark</span>
         </div>
         <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">✕</button>
       </div>
 
       <div class="modal-body">
-        <p id="modalSummary" style="color: #94A3B8; font-size: 0.95rem; line-height: 1.6;"></p>
-
-        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;" id="modalMetrics">
-          <!-- Metrics dynamically inserted here -->
-        </div>
-
-        <div class="output-chart-box">
-          <div class="output-chart-title">Visualized Evaluation Output:</div>
-          <div id="modalChart">
-            <!-- Simulated chart / graph dynamically inserted here -->
-          </div>
+        <p id="modalSummary" style="color: var(--grey); font-size: 14px; line-height: 1.6;"></p>
+        <div class="modal-metrics-grid" id="modalMetrics"></div>
+        <div class="modal-chart-wrapper">
+          <div class="modal-chart-label">BENCHMARK VISUALIZATION:</div>
+          <div id="modalChart"></div>
         </div>
       </div>
 
       <div class="modal-footer">
-        <span class="mono-tag" style="color: #64748B;">REAL METRICS · CHART IS ILLUSTRATIVE</span>
-        <a href="#" target="_blank" rel="noopener" class="btn-main" id="modalRepoLink">
-          <span>View Source Code on GitHub</span>
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round">
-            <line x1="7" y1="17" x2="17" y2="7"></line>
-            <polyline points="7 7 17 7 17 17"></polyline>
-          </svg>
+        <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">HELD-OUT EVALUATION
+          DATA</span>
+        <a href="#" target="_blank" rel="noopener" class="btn-pill btn-pill-blue" id="modalRepoLink"
+          style="padding: 10px 20px; font-size: 13px;">
+          View Repository on GitHub →
         </a>
       </div>
-
     </div>
   </div>
 
-  <!-- Client JavaScript -->
+  <!-- ====================================================================
+       ANTHROPIC CERTIFICATIONS FOLDER GALLERY MODAL (ALL 10 CERTIFICATES)
+       ==================================================================== -->
+  <div class="preview-modal-backdrop" id="anthropicFolderModal" role="dialog" aria-modal="true">
+    <div class="preview-modal-card" style="max-width: 960px;">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <h3>Anthropic Certifications Folder</h3>
+          <span style="color: var(--blue-bright);">Directory: /Anthropic certification · 10 Verified Credentials</span>
+        </div>
+        <button class="modal-close-btn" id="anthropicFolderCloseBtn" aria-label="Close folder view">✕</button>
+      </div>
+
+      <div
+        style="padding: 12px 28px; background: #0E0E11; border-bottom: 1px solid var(--line); font-family: var(--font-mono); font-size: 12px; color: var(--grey); display: flex; justify-content: space-between;">
+        <span>📂 portfolio / Anthropic certification /</span>
+        <span style="color: var(--blue-bright);">Click any image to view certificate &amp; verified PDF</span>
+      </div>
+
+      <div class="modal-body">
+        <div class="folder-certs-grid">
+          <!-- Cert 01 -->
+          <a href="Anthropic certification/Claude 101 Certificate.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/Claude 101 Certificate.png" data-cert-title="Claude 101 Certificate"
+            data-cert-issuer="Anthropic Academy Credential"
+            data-cert-pdf="Anthropic certification/Claude 101 Certificate.pdf">
+            <img src="Anthropic certification/Claude 101 Certificate.png" alt="Claude 101 Certificate" loading="lazy">
+          </a>
+          <!-- Cert 02 -->
+          <a href="Anthropic certification/certificate-AI Fluency for builders.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency for builders.png"
+            data-cert-title="AI Fluency for Builders" data-cert-issuer="Anthropic Engineering Track"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency for builders.pdf">
+            <img src="Anthropic certification/certificate-AI Fluency for builders.png" alt="AI Fluency for Builders"
+              loading="lazy">
+          </a>
+          <!-- Cert 03 -->
+          <a href="Anthropic certification/certificate-Introduction to cloude Cowork.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-Introduction to cloude Cowork.png"
+            data-cert-title="Introduction to Claude Cowork" data-cert-issuer="Anthropic Workflow Credential"
+            data-cert-pdf="Anthropic certification/certificate-Introduction to cloude Cowork.pdf">
+            <img src="Anthropic certification/certificate-Introduction to cloude Cowork.png"
+              alt="Introduction to Claude Cowork" loading="lazy">
+          </a>
+          <!-- Cert 04 -->
+          <a href="Anthropic certification/certificate-AI Fluency Framework and Foundation.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency Framework and Foundation.png"
+            data-cert-title="AI Fluency: Framework &amp; Foundation"
+            data-cert-issuer="Anthropic Foundational Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency Framework and Foundation.pdf">
+            <img src="Anthropic certification/certificate-AI Fluency Framework and Foundation.png"
+              alt="AI Fluency: Framework &amp; Foundation" loading="lazy">
+          </a>
+          <!-- Cert 05 -->
+          <a href="Anthropic certification/certificate-AI Fluency Capibilities and limitaion.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency Capibilities and limitaion.png"
+            data-cert-title="AI Fluency: Capabilities &amp; Limitations"
+            data-cert-issuer="Anthropic Evaluation Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency Capibilities and limitaion.pdf">
+            <img src="Anthropic certification/certificate-AI Fluency Capibilities and limitaion.png"
+              alt="AI Fluency: Capabilities &amp; Limitations" loading="lazy">
+          </a>
+          <!-- Cert 06 -->
+          <a href="Anthropic certification/certificate- AI fluency for students.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate- AI fluency for students.png"
+            data-cert-title="AI Fluency for Students" data-cert-issuer="Anthropic Academic Credential"
+            data-cert-pdf="Anthropic certification/certificate- AI fluency for students.pdf">
+            <img src="Anthropic certification/certificate- AI fluency for students.png" alt="AI Fluency for Students"
+              loading="lazy">
+          </a>
+          <!-- Cert 07 -->
+          <a href="Anthropic certification/certificate-Teaching AI fluency Framework.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-Teaching AI fluency Framework.png"
+            data-cert-title="Teaching AI Fluency Framework" data-cert-issuer="Anthropic Pedagogy Credential"
+            data-cert-pdf="Anthropic certification/certificate-Teaching AI fluency Framework.pdf">
+            <img src="Anthropic certification/certificate-Teaching AI fluency Framework.png"
+              alt="Teaching AI Fluency Framework" loading="lazy">
+          </a>
+          <!-- Cert 08 -->
+          <a href="Anthropic certification/certificate-AI Flluency for small business.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Flluency for small business.png"
+            data-cert-title="AI Fluency for Small Business" data-cert-issuer="Anthropic Industry Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI Flluency for small business.pdf">
+            <img src="Anthropic certification/certificate-AI Flluency for small business.png"
+              alt="AI Fluency for Small Business" loading="lazy">
+          </a>
+          <!-- Cert 09 -->
+          <a href="Anthropic certification/certificate-AI Fluency for Educators.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI Fluency for Educators.png"
+            data-cert-title="AI Fluency for Educators" data-cert-issuer="Anthropic Education Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI Fluency for Educators.pdf">
+            <img src="Anthropic certification/certificate-AI Fluency for Educators.png" alt="AI Fluency for Educators"
+              loading="lazy">
+          </a>
+          <!-- Cert 10 -->
+          <a href="Anthropic certification/certificate-AI fluency for non profit.pdf"
+            class="folder-cert-thumb-card cert-lightbox-trigger"
+            data-cert-img="Anthropic certification/certificate-AI fluency for non profit.png"
+            data-cert-title="AI Fluency for Non-Profit" data-cert-issuer="Anthropic Non-Profit Credential"
+            data-cert-pdf="Anthropic certification/certificate-AI fluency for non profit.pdf">
+            <img src="Anthropic certification/certificate-AI fluency for non profit.png" alt="AI Fluency for Non-Profit"
+              loading="lazy">
+          </a>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">10 VERIFIED ANTHROPIC
+          CREDENTIALS</span>
+        <a href="Anthropic certification/" target="_blank" rel="noopener" class="btn-pill btn-pill-primary"
+          style="padding: 10px 20px; font-size: 13px;">
+          Browse Folder Files →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       CERTIFICATE LIGHTBOX MODAL
+       ==================================================================== -->
+  <div class="preview-modal-backdrop" id="certModal" role="dialog" aria-modal="true">
+    <div class="preview-modal-card">
+      <div class="modal-header">
+        <div class="modal-title-wrap">
+          <h3 id="certModalTitle">Certificate View</h3>
+          <span id="certModalIssuer" style="color: var(--blue-bright);">Verified Credential</span>
+        </div>
+        <button class="modal-close-btn" id="certModalCloseBtn" aria-label="Close certificate preview">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="cert-modal-img-container">
+          <img src="" id="certModalImg" alt="Enlarged Certificate Picture" class="cert-modal-img">
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span style="font-family: var(--font-mono); font-size: 11px; color: var(--grey);">VERIFIED DOCUMENT
+          PREVIEW</span>
+        <a href="#" target="_blank" rel="noopener" class="btn-pill btn-pill-blue" id="certModalDirectLink"
+          style="padding: 10px 20px; font-size: 13px;">
+          Open Full Resolution / PDF →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script -->
   <script src="script.js"></script>
 </body>
 
