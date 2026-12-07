@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.*
+.netlify
+.venv
+node_modules
+server/node_modules
+dashboard/node_modules
+server/data/*.db
+server/data/*.db-*
+*.log
