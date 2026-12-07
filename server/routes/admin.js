@@ -1,9 +1,12 @@
 const express = require('express');
+const path = require('path');
+const { execFileSync } = require('child_process');
 const { z } = require('zod');
 const { db, parseJsonSafe, logActivity, saveVersion } = require('../db');
 const { DEFAULT_THEME } = require('../seed');
 const { syncPublishedJson, publishAll } = require('../publisher');
 
+const ROOT_DIR = path.resolve(__dirname, '..', '..');
 const router = express.Router();
 
 function actorName(req) {
@@ -823,6 +826,61 @@ router.post('/theme/reset', (req, res) => {
 router.post('/publish', (req, res) => {
   const payload = publishAll(actorName(req));
   return res.json({ ok: true, generated_at: payload.generated_at });
+});
+
+// 1-Click Publish & Deploy Live to GitHub -> Netlify
+router.post('/deploy-live', (req, res) => {
+  try {
+    const actor = actorName(req);
+    // 1. Publish draft theme & sync data/portfolio-published.json
+    publishAll(actor);
+
+    const runGit = (args) =>
+      execFileSync('git', args, {
+        cwd: ROOT_DIR,
+        encoding: 'utf-8',
+        timeout: 30000,
+      }).trim();
+
+    // 2. Stage only published snapshot and uploaded media assets
+    runGit(['add', 'data/portfolio-published.json', 'assets/uploads']);
+
+    const staged = runGit(['diff', '--cached', '--name-only']);
+    let commitHash = runGit(['rev-parse', '--short', 'HEAD']);
+    let committed = false;
+
+    if (staged) {
+      const stamp = new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
+      runGit(['commit', '-m', `Publish portfolio updates (${stamp})`]);
+      commitHash = runGit(['rev-parse', '--short', 'HEAD']);
+      committed = true;
+    }
+
+    // 3. Push to origin main (triggers Netlify auto-deploy)
+    runGit(['push', 'origin', 'main']);
+
+    logActivity(
+      'deploy',
+      'portfolio',
+      'Live Netlify Site',
+      committed
+        ? `Published & pushed commit ${commitHash} to GitHub (Netlify auto-deploying)`
+        : `Synced & verified origin/main is up to date (${commitHash})`,
+      actor
+    );
+
+    return res.json({
+      ok: true,
+      committed,
+      commitHash,
+      message: committed
+        ? `Deployed live! Commit ${commitHash} pushed to GitHub — Netlify is updating your site (~20s).`
+        : `Portfolio is already live and up to date on GitHub & Netlify (${commitHash}).`,
+    });
+  } catch (err) {
+    const detail = err?.stderr?.toString() || err?.message || 'Git push failed';
+    return res.status(500).json({ error: `Deploy failed: ${detail.slice(0, 220)}` });
+  }
 });
 
 // ============================================================================

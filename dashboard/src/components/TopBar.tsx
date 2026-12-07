@@ -70,8 +70,8 @@ export function TopBar({
   const handlePublish = async () => {
     setPublishing(true);
     try {
-      await api.post('/admin/publish');
-      toast('Portfolio published and synchronized with live site!');
+      const res = await api.post<{ message?: string }>('/admin/deploy-live');
+      toast(res.message || 'Published & pushed live to GitHub / Netlify!');
       onPublished?.();
     } catch (err: any) {
       toast(err.message, 'error');
@@ -127,10 +127,10 @@ export function TopBar({
           onClick={handlePublish}
           disabled={publishing}
           className="btn-primary py-1.5 px-3 text-xs"
-          title="Publish draft theme & sync live portfolio"
+          title="Publish changes and push directly to GitHub & Netlify"
         >
           <Rocket className="w-3.5 h-3.5" />
-          <span className="hidden md:inline">{publishing ? 'Publishing...' : 'Publish'}</span>
+          <span className="hidden md:inline">{publishing ? 'Deploying...' : 'Publish & Deploy Live'}</span>
         </button>
 
         <a
