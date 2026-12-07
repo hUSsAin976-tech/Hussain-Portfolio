@@ -217,6 +217,7 @@ const PROJECT_OUTPUTS = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
+  window.PROJECT_OUTPUTS = PROJECT_OUTPUTS;
   initScrollReveals();
   initThemeAwareNav();
   initNavScrollSpy();
@@ -226,6 +227,16 @@ document.addEventListener('DOMContentLoaded', () => {
   initModals();
   initMobileNav();
   initBackToTop();
+
+  // Exposed for portfolio-renderer.js after dynamic CMS hydration
+  window.reinitPortfolioInteractive = () => {
+    initScrollReveals();
+    initThemeAwareNav();
+    initNavScrollSpy();
+    initProcessNotesActive();
+    initSkillsBarsFill();
+    bindDynamicModalTriggers();
+  };
 });
 
 // --------------------------------------------------------------------------
@@ -402,8 +413,7 @@ function initSkillsBarsFill() {
 // --------------------------------------------------------------------------
 // 6. MODALS LOGIC (PREVIEW, ANTHROPIC FOLDER, CERTIFICATE LIGHTBOX)
 // --------------------------------------------------------------------------
-function initModals() {
-  // Output Preview Modal
+function bindDynamicModalTriggers() {
   const previewModal = document.getElementById('previewModal');
   const modalTitle = document.getElementById('modalTitle');
   const modalDomain = document.getElementById('modalDomain');
@@ -411,13 +421,21 @@ function initModals() {
   const modalMetrics = document.getElementById('modalMetrics');
   const modalChart = document.getElementById('modalChart');
   const modalRepoLink = document.getElementById('modalRepoLink');
-  const modalCloseBtn = document.getElementById('modalCloseBtn');
+  const anthropicFolderModal = document.getElementById('anthropicFolderModal');
+  const certModal = document.getElementById('certModal');
+  const certModalTitle = document.getElementById('certModalTitle');
+  const certModalIssuer = document.getElementById('certModalIssuer');
+  const certModalImg = document.getElementById('certModalImg');
+  const certModalDirectLink = document.getElementById('certModalDirectLink');
+  const certModalVerifyLink = document.getElementById('certModalVerifyLink');
 
   document.querySelectorAll('[data-project]').forEach(trigger => {
+    if (trigger.dataset.modalBound) return;
+    trigger.dataset.modalBound = '1';
     trigger.addEventListener('click', (e) => {
       e.preventDefault();
       const projKey = trigger.getAttribute('data-project');
-      const data = PROJECT_OUTPUTS[projKey];
+      const data = (window.PROJECT_OUTPUTS || PROJECT_OUTPUTS)[projKey];
       if (!data || !previewModal) return;
 
       modalTitle.textContent = data.title;
@@ -438,17 +456,9 @@ function initModals() {
     });
   });
 
-  if (modalCloseBtn && previewModal) {
-    modalCloseBtn.addEventListener('click', () => {
-      previewModal.classList.remove('is-open');
-      document.body.style.overflow = '';
-    });
-  }
-
-  // Anthropic Folder Modal
-  const anthropicFolderModal = document.getElementById('anthropicFolderModal');
-  const anthropicFolderCloseBtn = document.getElementById('anthropicFolderCloseBtn');
   document.querySelectorAll('.anthropic-folder-trigger').forEach(trigger => {
+    if (trigger.dataset.modalBound) return;
+    trigger.dataset.modalBound = '1';
     const openFolder = (e) => {
       e.preventDefault();
       if (anthropicFolderModal) {
@@ -462,23 +472,9 @@ function initModals() {
     });
   });
 
-  if (anthropicFolderCloseBtn && anthropicFolderModal) {
-    anthropicFolderCloseBtn.addEventListener('click', () => {
-      anthropicFolderModal.classList.remove('is-open');
-      document.body.style.overflow = '';
-    });
-  }
-
-  // Certificate Lightbox Modal
-  const certModal = document.getElementById('certModal');
-  const certModalTitle = document.getElementById('certModalTitle');
-  const certModalIssuer = document.getElementById('certModalIssuer');
-  const certModalImg = document.getElementById('certModalImg');
-  const certModalDirectLink = document.getElementById('certModalDirectLink');
-  const certModalVerifyLink = document.getElementById('certModalVerifyLink');
-  const certModalCloseBtn = document.getElementById('certModalCloseBtn');
-
   document.querySelectorAll('.cert-lightbox-trigger').forEach(trigger => {
+    if (trigger.dataset.modalBound) return;
+    trigger.dataset.modalBound = '1';
     trigger.addEventListener('click', (e) => {
       e.preventDefault();
       if (!certModal) return;
@@ -511,6 +507,31 @@ function initModals() {
       document.body.style.overflow = 'hidden';
     });
   });
+}
+
+function initModals() {
+  const previewModal = document.getElementById('previewModal');
+  const modalCloseBtn = document.getElementById('modalCloseBtn');
+  const anthropicFolderModal = document.getElementById('anthropicFolderModal');
+  const anthropicFolderCloseBtn = document.getElementById('anthropicFolderCloseBtn');
+  const certModal = document.getElementById('certModal');
+  const certModalCloseBtn = document.getElementById('certModalCloseBtn');
+
+  bindDynamicModalTriggers();
+
+  if (modalCloseBtn && previewModal) {
+    modalCloseBtn.addEventListener('click', () => {
+      previewModal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    });
+  }
+
+  if (anthropicFolderCloseBtn && anthropicFolderModal) {
+    anthropicFolderCloseBtn.addEventListener('click', () => {
+      anthropicFolderModal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    });
+  }
 
   if (certModalCloseBtn && certModal) {
     certModalCloseBtn.addEventListener('click', () => {

@@ -1,0 +1,13 @@
+{
+  "name": "hussain-portfolio-cms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified Personal Portfolio & Content Management Dashboard for Hussain Afroz Khan",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:dashboard": "npm --prefix dashboard run dev",
+    "build:dashboard": "npm --prefix dashboard run build",
+    "install:all": "npm --prefix server install && npm --prefix dashboard install"
+  }
+}

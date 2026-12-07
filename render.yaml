@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: hussain-portfolio-cms
+    runtime: node
+    plan: free
+    buildCommand: npm --prefix server install && npm --prefix dashboard install && npm --prefix dashboard run build
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        value: admin@hussainportfolio.local
+      - key: ADMIN_PASSWORD
+        value: ChangeMeNow123!
+      - key: ADMIN_NAME
+        value: Hussain Afroz Khan
+      - key: GEMINI_API_KEY
+        sync: false
