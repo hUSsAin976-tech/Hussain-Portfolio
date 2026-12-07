@@ -449,12 +449,16 @@ function initModals() {
   const anthropicFolderModal = document.getElementById('anthropicFolderModal');
   const anthropicFolderCloseBtn = document.getElementById('anthropicFolderCloseBtn');
   document.querySelectorAll('.anthropic-folder-trigger').forEach(trigger => {
-    trigger.addEventListener('click', (e) => {
+    const openFolder = (e) => {
       e.preventDefault();
       if (anthropicFolderModal) {
         anthropicFolderModal.classList.add('is-open');
         document.body.style.overflow = 'hidden';
       }
+    };
+    trigger.addEventListener('click', openFolder);
+    trigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') openFolder(e);
     });
   });
 
@@ -471,6 +475,7 @@ function initModals() {
   const certModalIssuer = document.getElementById('certModalIssuer');
   const certModalImg = document.getElementById('certModalImg');
   const certModalDirectLink = document.getElementById('certModalDirectLink');
+  const certModalVerifyLink = document.getElementById('certModalVerifyLink');
   const certModalCloseBtn = document.getElementById('certModalCloseBtn');
 
   document.querySelectorAll('.cert-lightbox-trigger').forEach(trigger => {
@@ -481,11 +486,26 @@ function initModals() {
       const title = trigger.getAttribute('data-cert-title') || 'Verified Credential';
       const issuer = trigger.getAttribute('data-cert-issuer') || 'Anthropic Academy';
       const pdf = trigger.getAttribute('data-cert-pdf') || img;
+      const verifyUrl = trigger.getAttribute('data-cert-verify');
+      const cta = trigger.getAttribute('data-cert-cta') || 'Open Full Resolution / PDF →';
 
       if (certModalImg) certModalImg.src = img;
       if (certModalTitle) certModalTitle.textContent = title;
       if (certModalIssuer) certModalIssuer.textContent = issuer;
-      if (certModalDirectLink) certModalDirectLink.href = pdf || img;
+      if (certModalDirectLink) {
+        certModalDirectLink.href = pdf || img;
+        certModalDirectLink.textContent = cta;
+        certModalDirectLink.classList.toggle('btn-pill-ghost', Boolean(verifyUrl));
+        certModalDirectLink.classList.toggle('btn-pill-blue', !verifyUrl);
+      }
+      if (certModalVerifyLink) {
+        if (verifyUrl) {
+          certModalVerifyLink.href = verifyUrl;
+          certModalVerifyLink.style.display = 'inline-flex';
+        } else {
+          certModalVerifyLink.style.display = 'none';
+        }
+      }
 
       certModal.classList.add('is-open');
       document.body.style.overflow = 'hidden';
@@ -495,7 +515,9 @@ function initModals() {
   if (certModalCloseBtn && certModal) {
     certModalCloseBtn.addEventListener('click', () => {
       certModal.classList.remove('is-open');
-      document.body.style.overflow = '';
+      if (!anthropicFolderModal || !anthropicFolderModal.classList.contains('is-open')) {
+        document.body.style.overflow = '';
+      }
     });
   }
 
@@ -505,7 +527,10 @@ function initModals() {
       modal.addEventListener('click', (e) => {
         if (e.target === modal) {
           modal.classList.remove('is-open');
-          document.body.style.overflow = '';
+          const anyStillOpen = [previewModal, anthropicFolderModal, certModal].some(
+            m => m && m.classList.contains('is-open')
+          );
+          if (!anyStillOpen) document.body.style.overflow = '';
         }
       });
     }

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae — Hussain Afroz Khan</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230A0A0B'/><path d='M28 26v48M28 50h44M72 26v48' stroke='white' stroke-width='8' stroke-linecap='round'/><circle cx='72' cy='50' r='6' fill='%231F4FE0'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F3F4F6;
+      --paper: #FFFFFF;
+      --ink: #0F172A;
+      --body: #334155;
+      --muted: #64748B;
+      --accent: #1E3A8A;
+      --rule: #CBD5E1;
+      --rule-light: #E2E8F0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.48;
+      padding: 28px 16px 40px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .action-bar {
+      max-width: 820px;
+      margin: 0 auto 16px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .action-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 5px;
+      cursor: pointer;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      color: var(--ink);
+      transition: all 0.16s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--ink);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #172554;
+      border-color: #172554;
+    }
+
+    .document {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--rule-light);
+      padding: 40px 46px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Formal Header */
+    .doc-header {
+      text-align: center;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .doc-header h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      text-transform: uppercase;
+    }
+
+    .doc-subtitle {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .contact-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      font-size: 0.8rem;
+      color: var(--body);
+      margin-top: 8px;
+    }
+
+    .contact-bar a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-bar a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .sep {
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 16px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+    }
+
+    p.summary {
+      font-size: 0.855rem;
+      color: var(--body);
+      text-align: justify;
+      line-height: 1.54;
+    }
+
+    .entry {
+      margin-bottom: 10px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .entry-title {
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-title a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .entry-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .entry-org {
+      font-weight: 500;
+      color: var(--body);
+    }
+
+    .entry-date {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      font-size: 0.81rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 1px;
+    }
+
+    ul.formal-list {
+      padding-left: 18px;
+      margin-top: 4px;
+      font-size: 0.835rem;
+      color: var(--body);
+    }
+
+    ul.formal-list li {
+      margin-bottom: 2.5px;
+    }
+
+    ul.formal-list strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Skills Table */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+
+    .skills-table th {
+      text-align: left;
+      width: 185px;
+      padding: 3px 10px 3px 0;
+      font-weight: 600;
+      color: var(--ink);
+      vertical-align: top;
+    }
+
+    .skills-table td {
+      padding: 3px 0;
+      color: var(--body);
+    }
+
+    /* Certifications Table */
+    .cert-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    .cert-table tr {
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .cert-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .cert-table td {
+      padding: 4.5px 8px 4.5px 0;
+      color: var(--body);
+      vertical-align: top;
+    }
+
+    .cert-table .cert-title {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .cert-table .cert-ref {
+      text-align: right;
+      white-space: nowrap;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .cert-table a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .cert-table a:hover {
+      text-decoration: underline;
+    }
+
+    @page {
+      size: A4;
+      margin: 11mm 13mm;
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        padding: 0;
+      }
+
+      .action-bar {
+        display: none;
+      }
+
+      .document {
+        max-width: 100%;
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+
+      a {
+        color: var(--ink) !important;
+        text-decoration: none !important;
+      }
+
+      .cert-table a {
+        color: var(--accent) !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .document {
+        padding: 24px 20px;
+      }
+
+      .skills-table th {
+        width: 130px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="action-bar">
+    <a href="index.html" class="btn">Back to Portfolio</a>
+    <div class="action-group">
+      <a href="resume.html" class="btn">View Detailed Resume</a>
+      <button onclick="window.print()" class="btn btn-primary">Print / Save CV as PDF</button>
+    </div>
+  </div>
+
+  <main class="document">
+    <header class="doc-header">
+      <h1>Hussain Afroz Khan</h1>
+      <div class="doc-subtitle">Machine Learning Engineer</div>
+      <div class="contact-bar">
+        <span>Lahore, Punjab, Pakistan</span>
+        <span class="sep">|</span>
+        <a href="mailto:khanhussainafroz@gmail.com">khanhussainafroz@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5" target="_blank"
+          rel="noopener">linkedin.com/in/hussain-afroz-khan-5b0a012b5</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/hUSsAin976-tech" target="_blank" rel="noopener">github.com/hUSsAin976-tech</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Executive Summary</h2>
+      <p class="summary">
+        Undergraduate Bachelor of Science in Artificial Intelligence candidate at NASTP Institute of Information
+        Technology (NIIT), Lahore, with applied industry experience as a Machine Learning Intern at FlyRank AI Corp.
+        Recognized as a Top Performer in the Pak Angels Generative and Agentic AI Training Program (HEC, NCEAC, and PEC
+        Cohort 11). Specializes in deep neural architectures, behavioral biometrics, time-series forecasting, and
+        empirical model evaluation with a strict commitment to baseline benchmarking and reproducible engineering.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Bachelor of Science in Artificial Intelligence (BS AI)</span>
+          <span class="entry-date">Sep 2024 &ndash; Jun 2028 (Expected)</span>
+        </div>
+        <div class="entry-sub">NASTP Institute of Information Technology (NIIT), Lahore, Pakistan</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Intermediate / Pre-University Studies</span>
+          <span class="entry-date">2022 &ndash; 2024</span>
+        </div>
+        <div class="entry-sub">Government College University (GCU), Lahore, Pakistan</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience &amp; Training</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Machine Learning Intern <span class="entry-org">&mdash; FlyRank AI
+              Corp.</span></span>
+          <span class="entry-date">Jul 2026 &ndash; Sep 2026 | Remote</span>
+        </div>
+        <ul class="formal-list">
+          <li>Completed 25 structured machine learning assignments covering data wrangling, embeddings and clustering,
+            intent and opportunity modeling, and production analytics workflows in Python, PyTorch, Pandas, and
+            Scikit-Learn.</li>
+          <li>Implemented automated missing-value imputation, feature scaling, and baseline-versus-candidate evaluation
+            pipelines with reproducible Jupyter experimentation logs.</li>
+          <li>Completed the <strong>Google Search Ranking &amp; Discoverability Capstone</strong>, formally reviewed and
+            accepted by the lead track mentor (Certificate ID: FR-D11-8F666-BFA37).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Generative &amp; Agentic AI Fellow (Top Performer) <span class="entry-org">&mdash;
+              Pak Angels &amp; ASPIRE Pakistan</span></span>
+          <span class="entry-date">Aug 2026 &ndash; Oct 2026 | Cohort 11</span>
+        </div>
+        <ul class="formal-list">
+          <li>Awarded <strong>Top Performer</strong> in the national HEC, NCEAC, PEC, and iCodeGuru Generative and
+            Agentic AI program (Certificate ID: PAGAI-TP-1049).</li>
+          <li>Engineered <strong>KeyGuard AI</strong> (Mid-Hackathon) for continuous keystroke biometric authentication
+            and a multi-agent student assistant featuring the <strong>Fahmly</strong> LMS agent (Grand Hackathon).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Projects</h2>
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title"><a href="https://github.com/hUSsAin976-tech/Keystroke-Authentication-Chatbot"
+              target="_blank" rel="noopener">KeyGuard AI &mdash; Continuous Keystroke Biometric Authentication
+              Chatbot</a></span>
+          <span class="entry-date">PyTorch LSTM &middot; FastAPI &middot; Gemini AI</span>
+        </div>
+        <ul class="formal-list">
+          <li>Built a zero-password behavioral biometric authentication system tracking six keystroke dynamics (dwell
+            time, flight time, digraph rhythm) with temporal risk smoothing and anomaly rejection (<a
+              href="https://keyguardai.netlify.app/" target="_blank" rel="noopener">keyguardai.netlify.app</a>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title"><a
+              href="https://github.com/hUSsAin976-tech/Stock-price-Forecasting-Project-Using-LSTM-and-Linear-Regression"
+              target="_blank" rel="noopener">Stock Price Forecasting Benchmark (4-Layer Deep LSTM vs. Linear
+              Regression)</a></span>
+          <span class="entry-date">TensorFlow/Keras &middot; Time-Series</span>
+        </div>
+        <ul class="formal-list">
+          <li>Evaluated a 4-layer Deep LSTM against a Linear Regression baseline on 20 years of Toyota daily stock data
+            (1,007-day held-out test set), empirically demonstrating Linear Regression superiority across all metrics
+            (<strong>RMSE 3.20 vs. 4.44</strong>, <strong>MAE 1.42 vs. 2.23</strong>, <strong>R&sup2; 0.99 vs.
+              0.98</strong>).</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title"><a
+              href="https://github.com/hUSsAin976-tech/Diabetes-Prediction-Using-Clinical-Dataset" target="_blank"
+              rel="noopener">Clinical Diabetes Prediction Classifier</a></span>
+          <span class="entry-date">Scikit-Learn &middot; Healthcare ML</span>
+        </div>
+        <ul class="formal-list">
+          <li>Benchmarked Logistic Regression, Random Forest, and KNN on the Pima Indians clinical dataset; selected
+            Logistic Regression (<strong>70.4% recall</strong>, <strong>0.813 ROC-AUC</strong>) to minimize false
+            negatives in clinical screening.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title"><a href="https://github.com/hUSsAin976-tech/Intelligent-Password-Strength-Checker"
+              target="_blank" rel="noopener">Intelligent Password Strength Checker</a></span>
+          <span class="entry-date">Security ML &middot; RockYou 100k+ Corpus</span>
+        </div>
+        <ul class="formal-list">
+          <li>Trained on over 100,000 leaked passwords from the RockYou breach corpus combining Shannon character
+            entropy and n-gram statistics to audit brute-force vulnerability in under 1 ms.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Technical Competencies</h2>
+      <table class="skills-table">
+        <tr>
+          <th>Programming &amp; Web</th>
+          <td>Python, SQL / MySQL, HTML, CSS, JavaScript, React, FastAPI</td>
+        </tr>
+        <tr>
+          <th>Machine Learning &amp; AI</th>
+          <td>TensorFlow/Keras, PyTorch, Scikit-Learn, Deep LSTM, Agentic AI, Prompt Engineering &amp;
+            Clustering, PCA</td>
+        </tr>
+        <tr>
+          <th>Data &amp; Evaluation</th>
+          <td>Pandas, NumPy, Matplotlib, Seaborn, RMSE/MAE/MSE/R&sup2;, ROC-AUC, Recall Diagnostics, Confusion Matrices
+          </td>
+        </tr>
+        <tr>
+          <th>Platforms &amp; Tooling</th>
+          <td>Git, GitHub, Jupyter Notebook, Google Colab, Gemini API, Claude</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Verified Certifications &amp; Honors</h2>
+      <table class="cert-table">
+        <tr>
+          <td><span class="cert-title">Generative &amp; Agentic AI Application Developer (Top Performer)</span> &mdash;
+            Pak Angels, ASPIRE Pakistan (HEC, NCEAC, PEC &amp; iCodeGuru)</td>
+          <td class="cert-ref">Oct 2026 &middot; <a
+              href="https://aspirepk.org/hub/certificate/3cef82c5-e43a-46f3-a6fc-764cab627dc1/" target="_blank"
+              rel="noopener">PAGAI-TP-1049</a></td>
+        </tr>
+        <tr>
+          <td><span class="cert-title">Machine Learning Internship &mdash; Certificate of Completion</span> &mdash;
+            FlyRank AI Corp.</td>
+          <td class="cert-ref">Sep 2026 &middot; <a href="https://internship.flyrank.ai/verify" target="_blank"
+              rel="noopener">FR-D11-8F666-BFA37</a></td>
+        </tr>
+        <tr>
+          <td><span class="cert-title">Generative AI: Prompt Engineering Basics</span> &mdash; IBM (via Coursera)</td>
+          <td class="cert-ref">2026 &middot; <a
+              href="https://www.coursera.org/account/accomplishments/verify/4PXUT9XNLGAI" target="_blank"
+              rel="noopener">4PXUT9XNLGAI</a></td>
+        </tr>
+        <tr>
+          <td><span class="cert-title">Data Analysis</span> &mdash; HP LIFE</td>
+          <td class="cert-ref">2026 &middot; <a
+              href="https://www.life-global.org/certificate/1032158f-63de-4cf2-972f-431c6077ceb2" target="_blank"
+              rel="noopener">Verify</a></td>
+        </tr>
+        <tr>
+          <td><span class="cert-title">Web Application Development</span> &mdash; NASTP Institute of Information
+            Technology (NIIT), Lahore</td>
+          <td class="cert-ref">Aug 2025 &middot; NIIT/WD/2025/09</td>
+        </tr>
+        <tr>
+          <td><span class="cert-title">Anthropic Academy &mdash; 10 Verified AI Fluency &amp; Claude Credentials</span>
+            (Claude 101, Builders, Cowork, Framework &amp; Foundations, +6)</td>
+          <td class="cert-ref">2026 &middot; <a href="resume.html#certifications-registry">All 10 Verified</a></td>
+        </tr>
+      </table>
+    </section>
+  </main>
+</body>
+
+</html>
