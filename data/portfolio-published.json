@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:59:20.307Z",
+  "generated_at": "2026-12-10T17:13:57.167Z",
   "mode": "published",
   "profile": {
     "id": 1,
@@ -32,7 +32,7 @@
     "footer_right_title": "AVAILABLE FOR OPPORTUNITIES",
     "footer_copyright": "© 2026 Hussain Afroz Khan",
     "status": "published",
-    "updated_at": "2026-12-07 18:59:08"
+    "updated_at": "2026-12-09 01:58:58"
   },
   "theme": {
     "mode": "dark",
@@ -618,12 +618,12 @@
       "group_name": "",
       "image_url": "assets/certs/flyrank-ml-internship.jpg",
       "pdf_url": "https://internship.flyrank.ai/verify",
-      "badge_label": "",
+      "badge_label": "Internship",
       "logo_type": "image",
       "status": "published",
       "sort_order": 2,
       "created_at": "2026-12-07 13:29:43",
-      "updated_at": "2026-12-07 13:29:43"
+      "updated_at": "2026-12-10 17:13:50"
     },
     {
       "id": 3,
@@ -1170,117 +1170,6 @@
     "cv": {
       "header": {
         "fullName": "Hussain Afroz Khan",
-        "subtitle": "Machine Learning Engineer",
-        "institutionLine": "",
-        "location": "Lahore, Punjab, Pakistan",
-        "email": "khanhussainafroz@gmail.com",
-        "linkedin": "https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5",
-        "github": "https://github.com/hUSsAin976-tech"
-      },
-      "summaryTitle": "Executive Summary",
-      "summaryParagraphs": [
-        "Undergraduate Bachelor of Science in Artificial Intelligence candidate at NASTP Institute of Information Technology (NIIT), Lahore, with applied industry experience as a Machine Learning Intern at FlyRank AI Corp. Recognized as a Top Performer in the Pak Angels Generative and Agentic AI Training Program (HEC, NCEAC, and PEC Cohort 11). Specializes in deep neural architectures, behavioral biometrics, time-series forecasting, and empirical model evaluation with a strict commitment to baseline benchmarking and reproducible engineering."
-      ],
-      "education": [
-        {
-          "degree": "Bachelor of Science in Artificial Intelligence (BS AI)",
-          "dates": "Sep 2024 – Jun 2028 (Expected)",
-          "institution": "NASTP Institute of Information Technology (NIIT), Lahore, Pakistan",
-          "bullets": []
-        },
-        {
-          "degree": "Intermediate / Pre-University Studies",
-          "dates": "2022 – 2024",
-          "institution": "Government College University (GCU), Lahore, Pakistan",
-          "bullets": []
-        }
-      ],
-      "experiences": [
-        {
-          "title": "Machine Learning Intern",
-          "organization": "FlyRank AI Corp.",
-          "dates": "Jul 2026 – Sep 2026 | Remote",
-          "subtitle": "",
-          "bullets": [
-            "Completed 25 structured machine learning assignments covering data wrangling, embeddings and clustering, intent and opportunity modeling, and production analytics workflows in Python, PyTorch, Pandas, and Scikit-Learn.",
-            "Implemented automated missing-value imputation, feature scaling, and baseline-versus-candidate evaluation pipelines with reproducible Jupyter experimentation logs.",
-            "Completed the Google Search Ranking & Discoverability Capstone, formally reviewed and accepted by the lead track mentor (Certificate ID: FR-D11-8F666-BFA37)."
-          ]
-        },
-        {
-          "title": "Generative & Agentic AI Fellow (Top Performer)",
-          "organization": "Pak Angels & ASPIRE Pakistan",
-          "dates": "Aug 2026 – Oct 2026 | Cohort 11",
-          "subtitle": "",
-          "bullets": [
-            "Awarded Top Performer in the national HEC, NCEAC, PEC, and iCodeGuru Generative and Agentic AI program (Certificate ID: PAGAI-TP-1049).",
-            "Engineered KeyGuard AI (Mid-Hackathon) for continuous keystroke biometric authentication and a multi-agent student assistant featuring the Fahmly LMS agent (Grand Hackathon)."
-          ]
-        }
-      ],
-      "projects": [
-        {
-          "title": "KeyGuard AI — Continuous Keystroke Biometric Authentication Chatbot",
-          "techLine": "PyTorch LSTM · FastAPI · Gemini AI",
-          "repoUrl": "https://github.com/hUSsAin976-tech/Keystroke-Authentication-Chatbot",
-          "liveUrl": "https://keyguardai.netlify.app/",
-          "bullets": [
-            "Built a zero-password behavioral biometric authentication system tracking six keystroke dynamics (dwell time, flight time, digraph rhythm) with temporal risk smoothing and anomaly rejection (keyguardai.netlify.app)."
-          ]
-        },
-        {
-          "title": "Stock Price Forecasting Benchmark (4-Layer Deep LSTM vs. Linear Regression)",
-          "techLine": "TensorFlow/Keras · Time-Series",
-          "repoUrl": "https://github.com/hUSsAin976-tech/Stock-price-Forecasting-Project-Using-LSTM-and-Linear-Regression",
-          "liveUrl": "",
-          "bullets": [
-            "Evaluated a 4-layer Deep LSTM against a Linear Regression baseline on 20 years of Toyota daily stock data (1,007-day held-out test set), empirically demonstrating Linear Regression superiority across all metrics (RMSE 3.20 vs. 4.44, MAE 1.42 vs. 2.23, R² 0.99 vs. 0.98)."
-          ]
-        },
-        {
-          "title": "Clinical Diabetes Prediction Classifier",
-          "techLine": "Scikit-Learn · Healthcare ML",
-          "repoUrl": "https://github.com/hUSsAin976-tech/Diabetes-Prediction-Using-Clinical-Dataset",
-          "liveUrl": "",
-          "bullets": [
-            "Benchmarked Logistic Regression, Random Forest, and KNN on the Pima Indians clinical dataset; selected Logistic Regression (70.4% recall, 0.813 ROC-AUC) to minimize false negatives in clinical screening."
-          ]
-        },
-        {
-          "title": "Intelligent Password Strength Checker",
-          "techLine": "Security ML · RockYou 100k+ Corpus",
-          "repoUrl": "https://github.com/hUSsAin976-tech/Intelligent-Password-Strength-Checker",
-          "liveUrl": "",
-          "bullets": [
-            "Trained on over 100,000 leaked passwords from the RockYou breach corpus combining Shannon character entropy and n-gram statistics to audit brute-force vulnerability in under 1 ms."
-          ]
-        }
-      ],
-      "competencies": [
-        {
-          "label": "Programming & Web",
-          "items": "Python, SQL / MySQL, HTML, CSS, JavaScript, React, FastAPI"
-        },
-        {
-          "label": "Machine Learning & AI",
-          "items": "TensorFlow/Keras, PyTorch, Scikit-Learn, Deep LSTM, Agentic AI, Prompt Engineering & Clustering, PCA"
-        },
-        {
-          "label": "Data & Evaluation",
-          "items": "Pandas, NumPy, Matplotlib, Seaborn, RMSE/MAE/MSE/R², ROC-AUC, Recall Diagnostics, Confusion Matrices"
-        },
-        {
-          "label": "Platforms & Tooling",
-          "items": "Git, GitHub, Jupyter Notebook, Google Colab, Gemini API, Claude"
-        }
-      ],
-      "honors": [],
-      "references": "",
-      "includeLiveCertificates": true
-    },
-    "resume": {
-      "header": {
-        "fullName": "Hussain Afroz Khan",
         "subtitle": "Machine Learning & Artificial Intelligence Engineer",
         "institutionLine": "Bachelor of Science in Artificial Intelligence · NASTP Institute of Information Technology (NIIT), Lahore",
         "location": "Lahore, Punjab, Pakistan",
@@ -1425,6 +1314,117 @@
         "Capstone Mentor Acceptance — FlyRank AI Corp.: Google Search Ranking & Discoverability Capstone formally reviewed and accepted by the lead track mentor upon completion of the Machine Learning Internship (September 2026)."
       ],
       "references": "Academic and professional references are available upon request.",
+      "includeLiveCertificates": true
+    },
+    "resume": {
+      "header": {
+        "fullName": "Hussain Afroz Khan",
+        "subtitle": "Machine Learning Engineer",
+        "institutionLine": "",
+        "location": "Lahore, Punjab, Pakistan",
+        "email": "khanhussainafroz@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/hussain-afroz-khan-5b0a012b5",
+        "github": "https://github.com/hUSsAin976-tech"
+      },
+      "summaryTitle": "Executive Summary",
+      "summaryParagraphs": [
+        "Undergraduate Bachelor of Science in Artificial Intelligence candidate at NASTP Institute of Information Technology (NIIT), Lahore, with applied industry experience as a Machine Learning Intern at FlyRank AI Corp. Recognized as a Top Performer in the Pak Angels Generative and Agentic AI Training Program (HEC, NCEAC, and PEC Cohort 11). Specializes in deep neural architectures, behavioral biometrics, time-series forecasting, and empirical model evaluation with a strict commitment to baseline benchmarking and reproducible engineering."
+      ],
+      "education": [
+        {
+          "degree": "Bachelor of Science in Artificial Intelligence (BS AI)",
+          "dates": "Sep 2024 – Jun 2028 (Expected)",
+          "institution": "NASTP Institute of Information Technology (NIIT), Lahore, Pakistan",
+          "bullets": []
+        },
+        {
+          "degree": "Intermediate / Pre-University Studies",
+          "dates": "2022 – 2024",
+          "institution": "Government College University (GCU), Lahore, Pakistan",
+          "bullets": []
+        }
+      ],
+      "experiences": [
+        {
+          "title": "Machine Learning Intern",
+          "organization": "FlyRank AI Corp.",
+          "dates": "Jul 2026 – Sep 2026 | Remote",
+          "subtitle": "",
+          "bullets": [
+            "Completed 25 structured machine learning assignments covering data wrangling, embeddings and clustering, intent and opportunity modeling, and production analytics workflows in Python, PyTorch, Pandas, and Scikit-Learn.",
+            "Implemented automated missing-value imputation, feature scaling, and baseline-versus-candidate evaluation pipelines with reproducible Jupyter experimentation logs.",
+            "Completed the Google Search Ranking & Discoverability Capstone, formally reviewed and accepted by the lead track mentor (Certificate ID: FR-D11-8F666-BFA37)."
+          ]
+        },
+        {
+          "title": "Generative & Agentic AI Fellow (Top Performer)",
+          "organization": "Pak Angels & ASPIRE Pakistan",
+          "dates": "Aug 2026 – Oct 2026 | Cohort 11",
+          "subtitle": "",
+          "bullets": [
+            "Awarded Top Performer in the national HEC, NCEAC, PEC, and iCodeGuru Generative and Agentic AI program (Certificate ID: PAGAI-TP-1049).",
+            "Engineered KeyGuard AI (Mid-Hackathon) for continuous keystroke biometric authentication and a multi-agent student assistant featuring the Fahmly LMS agent (Grand Hackathon)."
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "title": "KeyGuard AI — Continuous Keystroke Biometric Authentication Chatbot",
+          "techLine": "PyTorch LSTM · FastAPI · Gemini AI",
+          "repoUrl": "https://github.com/hUSsAin976-tech/Keystroke-Authentication-Chatbot",
+          "liveUrl": "https://keyguardai.netlify.app/",
+          "bullets": [
+            "Built a zero-password behavioral biometric authentication system tracking six keystroke dynamics (dwell time, flight time, digraph rhythm) with temporal risk smoothing and anomaly rejection (keyguardai.netlify.app)."
+          ]
+        },
+        {
+          "title": "Stock Price Forecasting Benchmark (4-Layer Deep LSTM vs. Linear Regression)",
+          "techLine": "TensorFlow/Keras · Time-Series",
+          "repoUrl": "https://github.com/hUSsAin976-tech/Stock-price-Forecasting-Project-Using-LSTM-and-Linear-Regression",
+          "liveUrl": "",
+          "bullets": [
+            "Evaluated a 4-layer Deep LSTM against a Linear Regression baseline on 20 years of Toyota daily stock data (1,007-day held-out test set), empirically demonstrating Linear Regression superiority across all metrics (RMSE 3.20 vs. 4.44, MAE 1.42 vs. 2.23, R² 0.99 vs. 0.98)."
+          ]
+        },
+        {
+          "title": "Clinical Diabetes Prediction Classifier",
+          "techLine": "Scikit-Learn · Healthcare ML",
+          "repoUrl": "https://github.com/hUSsAin976-tech/Diabetes-Prediction-Using-Clinical-Dataset",
+          "liveUrl": "",
+          "bullets": [
+            "Benchmarked Logistic Regression, Random Forest, and KNN on the Pima Indians clinical dataset; selected Logistic Regression (70.4% recall, 0.813 ROC-AUC) to minimize false negatives in clinical screening."
+          ]
+        },
+        {
+          "title": "Intelligent Password Strength Checker",
+          "techLine": "Security ML · RockYou 100k+ Corpus",
+          "repoUrl": "https://github.com/hUSsAin976-tech/Intelligent-Password-Strength-Checker",
+          "liveUrl": "",
+          "bullets": [
+            "Trained on over 100,000 leaked passwords from the RockYou breach corpus combining Shannon character entropy and n-gram statistics to audit brute-force vulnerability in under 1 ms."
+          ]
+        }
+      ],
+      "competencies": [
+        {
+          "label": "Programming & Web",
+          "items": "Python, SQL / MySQL, HTML, CSS, JavaScript, React, FastAPI"
+        },
+        {
+          "label": "Machine Learning & AI",
+          "items": "TensorFlow/Keras, PyTorch, Scikit-Learn, Deep LSTM, Agentic AI, Prompt Engineering & Clustering, PCA"
+        },
+        {
+          "label": "Data & Evaluation",
+          "items": "Pandas, NumPy, Matplotlib, Seaborn, RMSE/MAE/MSE/R², ROC-AUC, Recall Diagnostics, Confusion Matrices"
+        },
+        {
+          "label": "Platforms & Tooling",
+          "items": "Git, GitHub, Jupyter Notebook, Google Colab, Gemini API, Claude"
+        }
+      ],
+      "honors": [],
+      "references": "",
       "includeLiveCertificates": true
     }
   }
